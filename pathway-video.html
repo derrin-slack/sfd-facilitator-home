@@ -31,7 +31,8 @@
 <p class="note">Captions are available in the player's CC menu.</p>
 </main>
 <script>
-if (/[?&]bare/.test(location.search)) { document.getElementById('head').hidden = true; }
+var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+if ((framed && !/[?&]head/.test(location.search)) || /[?&]bare/.test(location.search)) { document.getElementById('head').hidden = true; document.querySelector('.wrap').style.paddingTop = '8px'; }
 </script>
 </body>
 </html>
