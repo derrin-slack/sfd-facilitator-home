@@ -6,31 +6,50 @@
 <title>What changed</title>
 <link rel="stylesheet" href="sfd.css">
 <style>
-.list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
-details{background:var(--card);border:2px solid var(--line);border-left:8px solid var(--c)}
-details[open]{border-color:#3A3640;border-left-color:var(--c)}
-summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;gap:14px;padding:10px 16px;font-weight:700;font-size:17px}
-summary::-webkit-details-marker{display:none}
-summary .n{width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:var(--c);color:var(--black);display:flex;align-items:center;justify-content:center;font-size:15px}
-summary .t{flex:1 1 auto}
-summary svg{flex:0 0 20px;transition:transform .2s}
-details[open] summary svg{transform:rotate(180deg)}
-summary:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
-.inner{display:flex;flex-wrap:wrap;gap:18px;padding:4px 16px 18px 62px;align-items:flex-start}
-.inner img{flex:1 1 300px;min-width:0;max-width:460px;width:100%;height:auto;border:1px solid var(--line)}
-.txt{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:12px}
+body{overflow:hidden}
+#dt:focus{outline:none}
+.wrap{padding-top:22px;padding-bottom:22px}
+.list{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.it{width:100%;background:var(--card);border:2px solid var(--line);border-left:8px solid var(--c);cursor:pointer;min-height:54px;display:flex;align-items:center;gap:14px;padding:8px 14px;color:var(--text);font:700 16px var(--body);text-align:left}
+.it:hover{border-color:#3A3640;border-left-color:var(--c)}.it:hover .t{color:var(--cyan)}
+.n{width:30px;height:30px;flex:0 0 30px;border-radius:50%;background:var(--c);color:var(--black);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.t{flex:1 1 auto}
+.it svg{flex:0 0 20px}
+#detail{display:none}
+.show-detail #intro,.show-detail #list{display:none}
+.show-detail #detail{display:block}
+.dtop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.dtop .btn{min-height:38px;padding:6px 12px;font-size:14px}
+.pager{display:flex;gap:6px}
+.pager button{width:38px;height:38px;border:2px solid var(--text);background:transparent;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pager button:disabled{opacity:.35;cursor:default}
+.dh{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.dh h2{font-size:22px;margin:0}
+.shot{display:block;width:100%;max-height:360px;object-fit:contain;object-position:center top;border:1px solid var(--line);background:#0E0B10}
+.txt{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
 .lbl{font-size:12px;font-weight:700;letter-spacing:.12em}
-.txt p{margin:4px 0 0;font-size:16px;line-height:1.5}
-@media (max-width:600px){.inner{padding-left:16px}}
+.txt p{margin:4px 0 0;font-size:15px;line-height:1.5}
+@media (min-width:700px){.txt{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 <div class="bar" aria-hidden="true"></div>
-<main class="wrap">
+<main class="wrap" id="main">
+<div id="intro">
 <p class="eyebrow" style="color:var(--pinkText)">Live now</p>
 <h1>What changed, and why</h1>
 <p class="sub">Your modules just got an update: clearer lesson pages, simpler navigation, and new tools to support your facilitation. Open each one to see what changed and how it helps you.</p>
+</div>
 <ul class="list" id="list"></ul>
+<section id="detail" aria-live="polite">
+<div class="dtop">
+<button type="button" class="btn ghost" id="back">All changes</button>
+<div class="pager"><button type="button" id="prev" aria-label="Previous change"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Next change"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div>
+<div class="dh"><span class="n" id="dn" aria-hidden="true"></span><h2 id="dt" tabindex="-1"></h2></div>
+<img class="shot" id="dimg" alt="">
+<div class="txt"><div><span class="lbl" style="color:var(--cyan)">WHAT CHANGED</span><p id="dw"></p></div><div><span class="lbl" style="color:var(--pinkText)">WHY IT HELPS</span><p id="dy" style="color:var(--soft)"></p></div></div>
+</section>
 </main>
 <script>
 var ITEMS = [
@@ -51,21 +70,30 @@ var ITEMS = [
   { c: 'var(--lav)', t: 'Two quick surveys to close each module', img: 'surveys', alt: 'Wrap up and celebrate cards: Club Student Survey, Post-Module Survey and SFD Innovator Certificate',
     what: 'Girls take the Club Student Survey and you take the Post-Module Survey. The old post-program surveys are retired.', why: 'Fewer forms, and both links live on the Printables page.' }
 ];
-var list = document.getElementById('list');
+var list = document.getElementById('list'), main = document.getElementById('main'), cur = 0;
+var CHEV = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2E2DF" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>';
 ITEMS.forEach(function (it, i) {
   var li = document.createElement('li');
-  var d = document.createElement('details'); d.style.setProperty('--c', it.c); if (i === 0) d.open = true;
-  var s = document.createElement('summary');
-  s.innerHTML = '<span class="n" aria-hidden="true"></span><span class="t"></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2E2DF" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
-  s.querySelector('.n').textContent = i + 1; s.querySelector('.t').textContent = it.t;
-  var inner = document.createElement('div'); inner.className = 'inner';
-  var img = document.createElement('img'); img.src = 'files/whats-new/' + it.img + '.jpg'; img.alt = it.alt; img.loading = 'lazy';
-  var txt = document.createElement('div'); txt.className = 'txt';
-  txt.innerHTML = '<div><span class="lbl" style="color:var(--cyan)">WHAT CHANGED</span><p class="w"></p></div><div><span class="lbl" style="color:var(--pinkText)">WHY IT HELPS</span><p class="y" style="color:var(--soft)"></p></div>';
-  txt.querySelector('.w').textContent = it.what; txt.querySelector('.y').textContent = it.why;
-  inner.appendChild(img); inner.appendChild(txt);
-  d.appendChild(s); d.appendChild(inner); li.appendChild(d); list.appendChild(li);
+  var b = document.createElement('button'); b.type = 'button'; b.className = 'it'; b.style.setProperty('--c', it.c);
+  b.innerHTML = '<span class="n" aria-hidden="true"></span><span class="t"></span>' + CHEV;
+  b.querySelector('.n').textContent = i + 1; b.querySelector('.t').textContent = it.t;
+  b.addEventListener('click', function () { show(i); });
+  li.appendChild(b); list.appendChild(li);
+  var pre = new Image(); pre.src = 'files/whats-new/' + it.img + '.jpg';
 });
+function show(i) {
+  cur = i; var it = ITEMS[i];
+  main.classList.add('show-detail');
+  var dn = document.getElementById('dn'); dn.textContent = i + 1; dn.style.background = it.c;
+  document.getElementById('dt').textContent = it.t;
+  var img = document.getElementById('dimg'); img.src = 'files/whats-new/' + it.img + '.jpg'; img.alt = it.alt;
+  document.getElementById('dw').textContent = it.what; document.getElementById('dy').textContent = it.why;
+  document.getElementById('prev').disabled = i === 0; document.getElementById('next').disabled = i === ITEMS.length - 1;
+  document.getElementById('dt').focus({ preventScroll: true });
+}
+document.getElementById('back').addEventListener('click', function () { main.classList.remove('show-detail'); list.querySelectorAll('.it')[cur].focus({ preventScroll: true }); });
+document.getElementById('prev').addEventListener('click', function () { if (cur > 0) show(cur - 1); });
+document.getElementById('next').addEventListener('click', function () { if (cur < ITEMS.length - 1) show(cur + 1); });
 </script>
 </body>
 </html>
