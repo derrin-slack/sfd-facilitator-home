@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're ready to launch your Club</title>
+<link rel="stylesheet" href="sfd.css">
+<style>
+html,body{overflow:hidden;background:transparent}
+.rc{position:relative;display:flex;align-items:center;gap:32px;padding:32px 40px;background:var(--black);border:2px solid var(--line);border-top:8px solid var(--pink);overflow:hidden}
+.blob{position:absolute;right:-90px;top:-120px;width:320px;height:320px;border-radius:50%;background:linear-gradient(45deg,var(--orange),var(--pink));opacity:.85;pointer-events:none}
+.shield{flex:0 0 136px;width:136px;height:136px;position:relative}
+.t{position:relative;flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:10px}
+.k{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan)}
+.h{font-family:var(--head);font-weight:700;font-size:clamp(26px,4.4vw,42px);line-height:1.02}
+.s{font-size:17px;line-height:1.45;color:var(--soft);max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+@media (max-width:720px){.rc{gap:20px;padding:24px 22px}.shield{flex-basis:92px;width:92px;height:92px}.blob{width:220px;height:220px;right:-90px;top:-110px}.s{font-size:15px}}
+@media (max-width:520px){.shield{display:none}.k{font-size:11px}}
+</style>
+</head>
+<body>
+<section class="rc" aria-labelledby="h">
+<div class="blob" aria-hidden="true"></div>
+<svg class="shield" role="img" aria-label="Facilitator Foundations shield badge" viewBox="0 0 720 720">
+  <defs><linearGradient id="fire" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF5700"/><stop offset="1" stop-color="#DA328A"/></linearGradient></defs>
+  <path d="M110 70 H610 V360 C610 535 480 625 360 680 C240 625 110 535 110 360 Z" fill="url(#fire)"/>
+  <path d="M160 120 H560 V355 C560 497 455 572 360 618 C265 572 160 497 160 355 Z" fill="#080609"/>
+  <path d="M520 150 l12 26 28 4 -20 20 5 28 -25 -13 -25 13 5 -28 -20 -20 28 -4 z" fill="#70E2F7"/>
+  <text x="360" y="500" text-anchor="middle" font-family="Power Grotesk, sans-serif" font-weight="700" font-size="360" fill="#FCF6F5">F</text>
+</svg>
+<div class="t">
+  <p class="k">Facilitator Foundations · Complete</p>
+  <h2 class="h" id="h">You're ready to launch your Club.</h2>
+  <p class="s">Your Club modules are unlocked, and your certificate is on its way. Next, pick your first module.</p>
+  <div class="btns">
+    <a class="btn" href="files/sfd-choosing-your-first-module.pdf" target="_blank" rel="noopener">Choose a Module</a>
+    <a class="btn ghost" href="https://sfdclubs.disco.co/home" target="_top">Back to For You</a>
+  </div>
+</div>
+</section>
+</body>
+</html>

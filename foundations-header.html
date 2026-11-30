@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundations quick links</title>
+<link rel="stylesheet" href="sfd.css">
+<style>
+html,body{background:transparent}
+body{overflow:hidden}
+.hd{background:var(--black);border:2px solid var(--line);border-top:8px solid var(--pink);padding:24px 28px 26px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 24px}
+.k{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px}
+.ttl{font-family:var(--head);font-weight:700;font-size:clamp(28px,4vw,38px);line-height:1.02}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+ol a{display:flex;align-items:center;gap:16px;background:#16121A;border:1px solid var(--line);padding:11px 16px;color:var(--text);text-decoration:none}
+ol a:hover{border-color:var(--cyan)}
+ol a:hover .nm{color:var(--cyan)}
+.n{flex:0 0 40px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:var(--black);font-family:var(--head);font-weight:700;font-size:22px}
+.nm{flex:1 1 auto;min-width:0;font-weight:700;font-size:18px}
+.tm{flex:0 0 auto;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;background:linear-gradient(45deg,var(--orange),var(--pink));padding:14px 20px;color:var(--black);font-weight:700}
+.ft b{font-size:18px}
+.ft a{color:var(--black);font-size:15px;text-underline-offset:3px}
+@media (max-width:640px){.hd{padding:20px 16px 20px}.nm{font-size:16px}.tm{display:none}.n{flex-basis:34px;width:34px;height:34px;font-size:19px}.ft b{font-size:16px}}
+</style>
+</head>
+<body>
+<section class="hd" aria-labelledby="ttl">
+<div class="top">
+  <div>
+    <p class="k">Facilitator Foundations · Start here</p>
+    <h2 class="ttl" id="ttl">Your first 35 minutes</h2>
+  </div>
+  <div class="btns">
+    <a class="btn" href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MTk=" target="_top">Printables</a>
+    <a class="btn ghost" href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MjM=" target="_top">Support Hours</a>
+    <a class="btn ghost" href="https://sfdclubs.disco.co/channel/Q2hhdENoYW5uZWw6OTU0NjE=" target="_top">Ask a Question</a>
+  </div>
+</div>
+<ol id="lessons"></ol>
+<div class="ft">
+  <b>Finish all five to unlock your Club modules.</b>
+  <a href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MjM=" target="_top">Register for the next Club Support Hours session.</a>
+</div>
+</section>
+<script>
+var L = 'https://sfdclubs.disco.co/p/launch-your-sfd-club/curriculum/overview?u=';
+var lessons = [
+  ['#FF5700', 'Clubs Onboarding Session', 'Watch · 5 min', 'a6d03a38-bf7a-4180-8b1a-f8c19707887b'],
+  ['#DA328A', 'STEM From Dance 101', 'Read · 5 min', 'eb807767-5a68-4aeb-b846-cf0b3130336e'],
+  ['#EBB1F4', 'Clubs Overview', 'Read · 5 min', '864b42ba-1045-4300-b87a-0a1817310ab1'],
+  ['#70E2F7', 'Facilitator Expectations', 'Watch · 8 min', 'fc467f22-b959-4c7b-b17c-0914ae1858d7'],
+  ['#FF5700', 'Building a Positive Learning Environment', 'Watch · 11 min', '932fcfef-bac8-456b-85e3-d86d846a1098']
+];
+var ol = document.getElementById('lessons');
+lessons.forEach(function (l, i) {
+  var li = document.createElement('li');
+  li.innerHTML = '<a href="' + L + l[3] + '" target="_top"><span class="n" style="background:' + l[0] + '">' + (i + 1) + '</span><span class="nm">' + l[1] + '</span><span class="tm">' + l[2] + '</span></a>';
+  ol.appendChild(li);
+});
+</script>
+</body>
+</html>
