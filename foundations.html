@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facilitator Foundations</title>
+<style>
+@font-face{font-family:"Power Grotesk";src:url("fonts/PowerGrotesk-Bold.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"Gilmer";src:url("fonts/gilmer-medium.woff2") format("woff2");font-weight:100 600}
+@font-face{font-family:"Gilmer";src:url("fonts/gilmer-bold.woff2") format("woff2");font-weight:700 900}
+:root{--black:#080609;--card:#18181B;--line:#2A2530;--pink:#DA328A;--orange:#FF5700;--cyan:#70E2F7;--lav:#EBB1F4;--text:#E9E6EA;--soft:#CFCAD2;--mute:#A3A3AD;--head:"Power Grotesk",Gilmer,Impact,sans-serif;--body:Gilmer,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent;color:var(--text);font-family:var(--body);overflow-x:hidden}
+body{overflow-y:auto}
+p,h1,h2,h3,ul,ol{margin:0}
+b{font-weight:700;color:#fff}
+.wrap{padding:4px 2px 8px}
+.k{font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.k.c{color:var(--cyan)}.k.l{color:var(--lav)}.k.o{color:var(--orange)}.k.p{color:var(--pink)}
+.lead{font-size:17px;line-height:1.55;color:var(--text)}
+.sec{margin-top:28px}
+.sec>.lead{margin-top:6px}
+/* header */
+.step{position:relative;display:flex;align-items:center;gap:18px;padding:14px 18px 14px 24px;background:var(--black);border:2px solid var(--line);color:#fff;overflow:hidden}
+.step:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:linear-gradient(180deg,var(--orange),var(--pink))}
+.step .t{flex:1;min-width:0}
+.step .t p+p{margin-top:3px;font-size:15px;color:var(--text)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;font-family:var(--body);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;background:transparent;color:#fff;border:2px solid #fff}
+.btn:hover,.btn:focus-visible{border-color:var(--cyan);color:var(--cyan)}
+h1{margin-top:6px;font-family:var(--head);font-weight:700;font-size:40px;line-height:1.05;color:#fff}
+.hd .k{margin-top:22px}
+.hd .lead{margin-top:12px}
+/* cards */
+.mission{margin-top:20px;background:var(--card);border:2px solid var(--line);border-top:6px solid var(--pink);padding:20px 22px}
+.mission .q{margin-top:8px;font-family:var(--head);font-size:24px;line-height:1.22;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:2px solid var(--line);border-left:6px solid var(--pink);padding:14px 16px}
+.card h3{font-weight:700;font-size:16px;color:#fff}
+.card p{margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
+.card.o{border-left-color:var(--orange)}.card.c{border-left-color:var(--cyan)}.card.l{border-left-color:var(--lav)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.stat{padding:16px 16px;background:var(--black);border:2px solid var(--line)}
+.stat .n{font-family:var(--head);font-size:40px;line-height:1;background:linear-gradient(45deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat p+p{margin-top:6px;font-size:14px;line-height:1.4;color:var(--soft)}
+.call{margin-top:12px;background:var(--black);border:2px solid var(--line);border-top:6px solid var(--cyan);padding:16px 20px}
+.call p{font-size:16px;line-height:1.55;color:var(--text)}
+.call h3{font-weight:700;font-size:17px;color:#fff;margin-bottom:6px}
+/* modules */
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.theme{background:var(--card);border:2px solid var(--line);padding:14px 14px 12px}
+.theme h3{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.mod{display:flex;align-items:center;gap:10px;padding:6px 0}
+.mod i{flex:0 0 30px;height:30px;display:flex;align-items:center;justify-content:center;font-style:normal;font-family:var(--head);font-size:17px;color:var(--black)}
+.mod span{font-size:14.5px;line-height:1.3;color:#fff}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.st{background:var(--black);border:2px solid var(--line);border-top:6px solid var(--pink);padding:12px 14px 14px}
+.st .n{font-family:var(--head);font-size:30px;line-height:1}
+.st h3{margin-top:8px;font-weight:700;font-size:16px;color:#fff}
+.st p{margin-top:4px;font-size:13.5px;line-height:1.4;color:var(--soft)}
+@media (max-width:720px){
+ .grid,.grid.two,.themes{grid-template-columns:1fr}
+ .stats{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ h1{font-size:30px}
+ .step{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+var FORYOU='https://sfdclubs.disco.co/home';
+var L={
+ '1':{t:'Clubs Onboarding Session',k:'Watch · 5 min',left:'about 35 minutes left'},
+ '2':{t:'STEM From Dance 101',k:'Read · 5 min',left:'about 30 minutes left',sub:'Two minutes on who we are and why your Club matters.'},
+ '3':{t:'Clubs Overview',k:'Read · 5 min',left:'about 25 minutes left',sub:'What a Club is, the nine modules, and how every module runs.'},
+ '4':{t:'Facilitator Expectations',k:'Watch · 8 min',left:'about 20 minutes left'},
+ '5':{t:'Building a Positive Learning Environment',k:'Watch · 11 min',left:'about 10 minutes left'}
+};
+var q=new URLSearchParams(location.search), n=q.get('l')||'2', part=q.get('part')||'header', d=L[n]||L['2'];
+function header(){
+ return '<div class="hd"><div class="step"><div class="t"><p class="k c">Step 1 of 5 · Facilitator Foundations</p><p>Lesson '+n+' of 5 · '+d.left+'. Your place is saved, so you can come back any time.</p></div><a class="btn" href="'+FORYOU+'" target="_top">Back to For You</a></div>'+
+ '<p class="k l">Lesson '+n+' · '+d.k+'</p><h1>'+d.t+'</h1>'+(d.sub?'<p class="lead">'+d.sub+'</p>':'')+'</div>';
+}
+function body2(){
+ var dance=[['Learning in the body','when a girl trains a model on her own breaking moves, the idea lives in her body as well as her mind.',''],
+  ['Belonging',"dance styles rooted in girls' own cultures tell them, from day one, that they belong here.",'o'],
+  ['Joy','joy lowers anxiety and keeps girls coming back, and coming back is where learning grows.','c'],
+  ['Sequencing','building a routine means breaking moves into ordered steps, just like an algorithm.','l'],
+  ['Problem solving','making a dance fit the music, the time and the group is the same design thinking engineers use.',''],
+  ['Teamwork','a crew that builds and performs a dance together practices the same skills a team uses to build software.','o']];
+ var stats=[['76%','of girls report feeling they belong in STEM spaces','more than double the national average of 35%'],
+  ['90%','are excited about STEM careers',''],
+  ['97%','of facilitators saw their girls grow more confident',''],
+  ['14','years of dance-integrated STEM','and a seven-year research partnership with NYU Steinhardt, funded by NSF']];
+ return '<div class="mission"><p class="k c">Our mission</p><p class="q">STEM From Dance equips girls to become the innovators, engineers, and creators the world needs, building creativity, confidence, and skills through the transformative power of dance.</p></div>'+
+ '<div class="sec"><p class="k l">Our vision</p><p class="lead">A future where girls from every community lead in STEM careers, drive innovation, and build economic prosperity for their families and communities.</p></div>'+
+ '<div class="sec"><p class="k o">What we do</p><p class="lead">Through SFD Clubs, we train teachers, after-school leaders, and community members like you to guide girls through year-round, dance-integrated STEM, from AI and data science to computer science and engineering. Girls build creativity, confidence, and skills over months, with the same caring adult and the same circle of peers.</p></div>'+
+ '<div class="sec"><p class="k p">Why dance</p><p class="lead">Dance gives girls a reason to care about the STEM before anyone asks them to master it. Time in a Club gives that curiosity room to become skill.</p><div class="grid">'+
+ dance.map(function(c){return '<div class="card '+c[2]+'"><h3>'+c[0]+'</h3><p>'+c[1].charAt(0).toUpperCase()+c[1].slice(1)+'</p></div>'}).join('')+'</div></div>'+
+ '<div class="sec"><p class="k c">Why it works</p><div class="stats">'+
+ stats.map(function(s){return '<div class="stat"><p class="n">'+s[0]+'</p><p><b>'+s[1]+'</b>'+(s[2]?', '+s[2]:'')+'.</p></div>'}).join('')+'</div></div>'+
+ '<div class="call"><h3>Why you matter</h3><p>Girls start forming their ideas about STEM by about age eight, and many of those signals come from the adults around them. You are one of those adults. When you change how girls experience STEM, you change who enters the STEM workforce.</p></div>';
+}
+function body3(){
+ var special=[['The same caring adult',"You meet with the same girls session after session, so you can notice their progress and push them when they're ready.",''],
+  ['Built for progression','Every module ends in something girls made. Run several modules and girls take on more each time.','o'],
+  ['A community of girls who do STEM','Girls rehearse, debug and perform together until doing STEM feels normal.','c']];
+ var col={A:'#DA328A',B:'#FF5700',C:'#70E2F7',D:'#EBB1F4',E:'#DA328A',F:'#FF5700',G:'#70E2F7',H:'#EBB1F4',I:'#DA328A'};
+ var themes=[['AI and computing',[['A','Afrobeats & AI'],['B','Reggaeton, Algorithms & Virality'],['D','Break Dance Machine'],['I','ChoreoGPT']]],
+  ['Physics and engineering',[['C','Rhythm, Rotation & Radical Moves'],['G','Speakerboxx'],['H','Dance Shoe Design']]],
+  ['Health and environment',[['E','Carbon Footstep'],['F','No Breath, No Justice']]]];
+ var steps=[['Pick','choose a module that fits your girls.','#DA328A'],['Prep','read Before You Teach and print what you need.','#FF5700'],['Teach','follow the lessons, one at a time.','#70E2F7'],['Get help','ask SFD or join Club Support Hours.','#EBB1F4'],['Celebrate','share the final piece and do the surveys.','#DA328A']];
+ return '<div class="sec" style="margin-top:20px"><p class="k c">What a Club is</p><p class="lead">An SFD Club brings SFD\'s curriculum into your school or community organization, year-round. SFD provides the curriculum, training and materials at no cost, and Clubs are free to sites and families. You set a schedule that fits your community, most often once or twice a week.</p></div>'+
+ '<div class="sec"><p class="k l">What makes a Club special</p><div class="grid">'+special.map(function(c){return '<div class="card '+c[2]+'"><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>'}).join('')+'</div></div>'+
+ '<div class="sec"><p class="k o">Nine modules to choose from</p><p class="lead">Choose the modules that fit your girls\' interests and your schedule. Run one module or several, in any order.</p><div class="themes">'+
+ themes.map(function(t){return '<div class="theme"><h3>'+t[0]+'</h3>'+t[1].map(function(m){return '<div class="mod"><i style="background:'+col[m[0]]+'">'+m[0]+'</i><span>'+m[1]+'</span></div>'}).join('')+'</div>'}).join('')+'</div></div>'+
+ '<div class="sec"><p class="k p">Every module runs the same way</p><div class="steps">'+steps.map(function(s,i){return '<div class="st" style="border-top-color:'+s[2]+'"><p class="n" style="color:'+s[2]+'">'+(i+1)+'</p><h3>'+s[0]+'</h3><p>'+s[1].charAt(0).toUpperCase()+s[1].slice(1)+'</p></div>'}).join('')+'</div></div>'+
+ '<div class="call"><h3>Along the way</h3><p>Girls track their progress in a <b>Pathway Passport</b> and earn milestones. At the end of each module, girls take a short survey and you fill out the Post-Module Survey.</p></div>';
+}
+var html = part==='body' ? (n==='3'?body3():body2()) : header();
+document.getElementById('app').innerHTML=html;
+</script>
+</body>
+</html>
