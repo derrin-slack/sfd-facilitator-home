@@ -339,37 +339,37 @@
   },
   "C": {
     "count": 5,
-    "base": "https://sfdclubs.disco.co/p/module-c-rhythm-rotation-radical-moves-new-layout-draft/curriculum/overview?drawerTab=module&u=",
+    "base": "https://sfdclubs.disco.co/p/module-c/curriculum/overview?drawerTab=module&u=",
     "lessons": {
       "1": {
         "name": "Humans in the Hoop",
         "minutes": 90,
-        "planId": "7ae0a51a-cf85-4f62-b26e-787f0be2f17d",
+        "planId": "e866847c-a53f-4b4b-a005-58cadd1501d2",
         "question": "What keeps a hula hoop up?",
         "steps": {
           "warmup": {
-            "id": "7f26c06a-4943-41b3-9385-df1d6fb8c81c",
+            "id": "93b63ce9-2d8a-46cc-a859-5909df5ecd1b",
             "label": "Warm up",
             "min": 20,
             "blurb": "crews and roles, hoop stories, See Think Wonder",
             "goal": "Crews form, pick roles and get curious about hoop dance."
           },
           "learn": {
-            "id": "dbcac463-1ba3-4b47-bb03-bfb386523060",
+            "id": "c0e54126-98e5-44b0-9ce5-08e661a3eeb3",
             "label": "Learn",
             "min": 30,
             "blurb": "Hoop Challenge, science of the spin",
             "goal": "Crews collect data on hoop sizes and learn what keeps a hoop up."
           },
           "tryit": {
-            "id": "6ad9bba7-d249-44b3-ac66-8e23169e7f2d",
+            "id": "1ec75204-c6e2-426b-949a-b6b71a96d785",
             "label": "Try it",
             "min": 30,
             "blurb": "hoop tutorial, challenge levels",
             "goal": "Every girl practices hoop moves at a level that stretches her."
           },
           "reflect": {
-            "id": "9e7e9ba6-bfa0-4bf5-b1ed-648f567ba9c4",
+            "id": "2beff33f-a148-4bea-ac7a-bf726e0cc8f9",
             "label": "Reflect",
             "min": 10,
             "blurb": "3-2-1",
@@ -384,32 +384,32 @@
       "2": {
         "name": "Old School Beats",
         "minutes": 90,
-        "planId": "bee29286-15e1-4d58-9afd-55851b592e28",
+        "planId": "556ce9da-cba1-4d47-ac96-a52c1f539cfd",
         "question": "How do drums create the rhythms that power dance?",
         "steps": {
           "warmup": {
-            "id": "0d787659-4036-4a29-8841-fd37a52f95fc",
+            "id": "cd0be874-0d17-43c3-9344-9fcb5eb3ca47",
             "label": "Warm up",
             "min": 20,
             "blurb": "role rotation, song share, name that instrument",
             "goal": "Crews rotate roles and start listening closely to sound."
           },
           "learn": {
-            "id": "590e0b28-0d34-4331-a802-a289f6921c77",
+            "id": "23476d8b-cd4e-429d-8675-92b3a093f3f4",
             "label": "Learn",
             "min": 30,
             "blurb": "sound waves, oscilloscope",
             "goal": "Girls see that pitch comes from frequency and volume comes from amplitude."
           },
           "tryit": {
-            "id": "78446fb1-2c0f-4d45-bbb7-38eda2d2bd0d",
+            "id": "4469ad17-66cd-4f11-a76b-73d618fc3898",
             "label": "Try it",
             "min": 30,
             "blurb": "Sound Scavenger Hunt, drum design talk",
             "goal": "Crews find and sort sounds, then connect them to how drums are built."
           },
           "reflect": {
-            "id": "29542106-0a12-4397-88c7-12e6a9bd10ad",
+            "id": "16bf2d05-0d53-450d-a81b-8f2d4ef0f82b",
             "label": "Reflect",
             "min": 10,
             "blurb": "reflection, preview",
@@ -424,32 +424,32 @@
       "3": {
         "name": "Build the Beat",
         "minutes": 90,
-        "planId": "6ead8212-70e7-4c56-9753-b6162719df37",
+        "planId": "b5201d43-17df-4761-9b17-81389ea039b1",
         "question": "How can I build an instrument that makes the sound I want?",
         "steps": {
           "warmup": {
-            "id": "4596e1ca-98c3-410f-bbf8-abff1b780958",
+            "id": "a4c065fa-c9ae-4206-81a8-b80a2914052d",
             "label": "Warm up",
             "min": 15,
             "blurb": "role rotation, STOMP, the challenge",
             "goal": "Crews rotate roles and take on the instrument design challenge."
           },
           "learn": {
-            "id": "518cbda5-9aa1-47c0-9417-891f88702a99",
+            "id": "e03c5384-df0e-4ae9-84c6-a82b73ffc955",
             "label": "Learn",
             "min": 15,
             "blurb": "design cycle, plans",
             "goal": "Crews plan their instrument before they build."
           },
           "tryit": {
-            "id": "f53ebffd-fdf2-49a4-a9c9-da698708199e",
+            "id": "3d9b5428-8329-4a0d-9e82-8b1028b1451f",
             "label": "Try it",
             "min": 50,
             "blurb": "build, test, refine",
             "goal": "Crews build, test and improve their instruments."
           },
           "reflect": {
-            "id": "2ae5a1b3-8538-4c16-90bf-833cb5889ab9",
+            "id": "7966fc70-6e80-4487-bf70-b9d902058d9c",
             "label": "Reflect",
             "min": 10,
             "blurb": "sound check, reflection",
@@ -464,18 +464,18 @@
       "4": {
         "name": "Rehearsal & Refinement",
         "minutes": 90,
-        "planId": "2421bcb2-8c90-4ff3-9401-6c8772f1f044",
+        "planId": "ba20b248-73a2-4292-a1bd-1bdd45096a69",
         "question": "How do we bring science and dance together in one performance?",
         "steps": {
           "warmup": {
-            "id": "f51bb622-9d04-41c2-b6b9-544472ffd6f1",
+            "id": "f0a71771-3b8c-4aa9-ac49-35ed3ccff206",
             "label": "Warm up",
             "min": 15,
             "blurb": "performance roles, planning",
             "goal": "Crews take performance roles and plan their routine."
           },
           "learn": {
-            "id": "658d37ca-ea0c-4a4e-87e5-1cd86f6763cb",
+            "id": "15733b69-6cec-4617-b83d-542527498279",
             "label": "Learn",
             "sub": "Refine",
             "min": 15,
@@ -483,7 +483,7 @@
             "goal": "Crews improve their instruments using what they know about sound."
           },
           "tryit": {
-            "id": "a0e8e01f-1679-459b-aa1b-5deb0fb0fe77",
+            "id": "d496b728-2247-44e3-87a3-bcc8adea5944",
             "label": "Try it",
             "sub": "Rehearse",
             "min": 40,
@@ -491,7 +491,7 @@
             "goal": "Crews build and rehearse a 60 to 90 second routine."
           },
           "reflect": {
-            "id": "933e0291-f44a-49da-a995-8981bd6cf27f",
+            "id": "2f638688-05f5-4806-b077-16e39f429c3c",
             "label": "Reflect",
             "sub": "Preview",
             "min": 20,
@@ -507,18 +507,18 @@
       "5": {
         "name": "Showcase",
         "minutes": 75,
-        "planId": "447fb8ab-0bc7-4156-ba9e-fe9c355ab6ae",
+        "planId": "944bd584-6850-4edc-8019-78a9f952cb15",
         "question": "How do we celebrate everything we've learned?",
         "steps": {
           "warmup": {
-            "id": "5a4b3b69-e179-4c93-bc2d-d2217f0bb583",
+            "id": "21b41aa0-44ef-4972-b3dd-c4296e85a58b",
             "label": "Warm up",
             "min": 15,
             "blurb": "showcase roles, final warm-up",
             "goal": "Crews confirm roles and run their routine one last time."
           },
           "learn": {
-            "id": "99194296-4c3d-4197-9626-c2f4c5c05c2d",
+            "id": "64e34595-1eb1-4d20-b4a3-a2ed7bdf8442",
             "label": "Learn",
             "sub": "Showcase",
             "min": 40,
@@ -526,7 +526,7 @@
             "goal": "Every crew performs and explains its science."
           },
           "tryit": {
-            "id": "e2d1b069-5b7d-445b-94dc-22e5aaaf0648",
+            "id": "dfec6e4f-b7fb-41fd-b768-6166bfdf4c7c",
             "label": "Try it",
             "sub": "Reflect",
             "min": 10,
@@ -534,7 +534,7 @@
             "goal": "Girls reflect on what they learned across the module."
           },
           "reflect": {
-            "id": "ee4cf886-e2b0-4107-99ce-450a6ff61a56",
+            "id": "23a03400-c735-42c3-83fc-bb8a9a827e45",
             "label": "Reflect",
             "sub": "Celebrate",
             "min": 10,
