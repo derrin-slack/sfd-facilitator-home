@@ -720,37 +720,37 @@
   },
   "E": {
     "count": 5,
-    "base": "https://sfdclubs.disco.co/p/module-e-carbon-footstep-new-layout-draft/curriculum/overview?drawerTab=module&u=",
+    "base": "https://sfdclubs.disco.co/p/module-e-carbon-footstep/curriculum/overview?drawerTab=module&u=",
     "lessons": {
       "1": {
         "name": "Take Space, Make Space",
         "minutes": 90,
-        "planId": "8b622bd3-4580-4c82-b00b-eecc5ce91bb2",
+        "planId": "aff0cf43-9fac-44bf-8d14-c5e576254a14",
         "question": "What does my lifestyle cost the atmosphere, and what would I change if I knew?",
         "steps": {
           "warmup": {
-            "id": "aa504c12-d652-4cf3-b23a-2a9e2eb20c22",
+            "id": "7f2b4b7b-549d-4d84-b9e8-f5d2e06b6133",
             "label": "Warm up",
             "min": 18,
             "blurb": "crews and roles, take up space",
             "goal": "Crews form, pick roles and practice taking up space."
           },
           "learn": {
-            "id": "ca01f29b-7af5-4aee-ab75-c1171ef7f15f",
+            "id": "c1a7dc81-b8c0-4024-8f1b-46fbc884b308",
             "label": "Learn",
             "min": 12,
             "blurb": "what a carbon footprint is",
             "goal": "Girls learn what a carbon footprint is and its four main sources."
           },
           "tryit": {
-            "id": "18c3daf1-b301-4e34-a9bc-914b504fdcb9",
+            "id": "309214d0-3e42-4afd-8ed6-f01e55d42cf9",
             "label": "Try it",
             "min": 40,
             "blurb": "footprint worksheet, compare in crews",
             "goal": "Each girl estimates her footprint on paper and her crew compares results."
           },
           "reflect": {
-            "id": "cf3e9d76-c39b-440e-adfd-ab20c19bd8f0",
+            "id": "55169a06-b88c-417b-83f1-e4e4b64a8ca1",
             "label": "Reflect",
             "min": 20,
             "blurb": "commitment card, module preview",
@@ -765,32 +765,32 @@
       "2": {
         "name": "This Is Step",
         "minutes": 90,
-        "planId": "54a12313-e594-46b5-943b-b0961b577082",
+        "planId": "ed017d2a-fd14-46b1-b58a-1b83a22a87a8",
         "question": "How does a dance tradition built to claim space carry a message?",
         "steps": {
           "warmup": {
-            "id": "a723018c-00ca-4f48-b981-93bb7d87baee",
+            "id": "24b93c61-de0f-4748-a8df-a729f5a70da5",
             "label": "Warm up",
             "min": 13,
             "blurb": "role rotation, the first beat",
             "goal": "Crews rotate roles and try to make one sound together."
           },
           "learn": {
-            "id": "6b12a0b7-fad8-4e71-abe6-1723ee6768e7",
+            "id": "6e91b4cc-c4bc-4790-bb67-15fb50a8c82f",
             "label": "Learn",
             "min": 37,
             "blurb": "where step came from, four elements",
             "goal": "Girls learn where step came from and name its four elements."
           },
           "tryit": {
-            "id": "e42dfd5a-1401-44aa-bd05-10d356cbbed6",
+            "id": "772ba69d-ffdf-4250-b16a-3e175731a513",
             "label": "Try it",
             "min": 30,
             "blurb": "basic step rhythm, add one element",
             "goal": "Every crew learns the basic rhythm and adds the element it chose."
           },
           "reflect": {
-            "id": "fa971b0e-403d-4e25-9a54-6b3b1b6d9206",
+            "id": "9927541f-9062-473f-9742-7ad9ac1587e4",
             "label": "Reflect",
             "min": 10,
             "blurb": "reflection, chant preview",
@@ -805,32 +805,32 @@
       "3": {
         "name": "Choreographing Change",
         "minutes": 90,
-        "planId": "c4b1f65e-909c-4ccc-99e3-e8790b014ee2",
+        "planId": "5f0c34bd-6ddc-4f09-8c18-100438e7194d",
         "question": "What does your crew want the audience to hear, and how does the body deliver it?",
         "steps": {
           "warmup": {
-            "id": "aca95d69-f1dc-485c-ade4-730f73714b39",
+            "id": "647b572b-d409-405b-8dc4-b0998a48832e",
             "label": "Warm up",
             "min": 13,
             "blurb": "role rotation, first lines",
             "goal": "Crews rotate roles and brainstorm phrases for the chant."
           },
           "learn": {
-            "id": "966926c9-c7ff-49cc-95a4-b912b76240e3",
+            "id": "fe4f7983-90a8-4c52-8241-a973ece95007",
             "label": "Learn",
             "min": 35,
             "blurb": "sample chants, write the chant",
             "goal": "Crews study what makes a chant work and write their own."
           },
           "tryit": {
-            "id": "912925fc-fd81-425a-833c-59f6528f3143",
+            "id": "a473a075-7a16-43fd-adb1-8db6da293cfa",
             "label": "Try it",
             "min": 30,
             "blurb": "one move per line",
             "goal": "Crews build a first pass of the routine, one move per line."
           },
           "reflect": {
-            "id": "d20b2f1e-c891-416b-a421-e5d3d9a335bd",
+            "id": "418438c5-7cfb-4ed3-997b-b21e0b556ce5",
             "label": "Reflect",
             "min": 12,
             "blurb": "first-pass demos, preview",
@@ -845,18 +845,18 @@
       "4": {
         "name": "Practice Makes Powerful",
         "minutes": 90,
-        "planId": "5e8f5d48-9d6f-49a7-8fb6-94b601d9129e",
+        "planId": "13709bfe-f309-48f6-9907-28b08fa2f89e",
         "question": "What one fix makes your routine land for the audience?",
         "steps": {
           "warmup": {
-            "id": "c50412c5-1d77-4244-b77c-361f8c2a15fa",
+            "id": "08c7f0a4-b0ee-4a7b-9bb7-c97821465d32",
             "label": "Warm up",
             "min": 10,
             "blurb": "role rotation, run-through warm-up",
             "goal": "Crews rotate roles and warm up with their routine."
           },
           "learn": {
-            "id": "62ab5adc-5388-4348-901f-5397196bb042",
+            "id": "7c9666e0-0d6d-4605-8eab-c644d33f26d3",
             "label": "Learn",
             "sub": "Cycle 1",
             "min": 20,
@@ -864,7 +864,7 @@
             "goal": "Crews rehearse on their own and spot what needs work."
           },
           "tryit": {
-            "id": "47ea7957-49e7-4fc3-a147-03ee21ee937b",
+            "id": "8f4b08e9-7cb8-4a84-a983-e07a0fcd14ef",
             "label": "Try it",
             "sub": "Cycles 2 and 3",
             "min": 45,
@@ -872,7 +872,7 @@
             "goal": "Each crew gets one fix, applies it and locks the routine."
           },
           "reflect": {
-            "id": "447d29c6-5311-425b-9d9e-c628d4e76e24",
+            "id": "0cc8f32c-8c27-4f95-899e-7754fea50b42",
             "label": "Reflect",
             "min": 15,
             "blurb": "confidence check, Showcase plan",
@@ -887,18 +887,18 @@
       "5": {
         "name": "Sustainable Step Showcase",
         "minutes": 90,
-        "planId": "563a7112-8434-4b16-ac14-8a107aaaa027",
+        "planId": "b4533399-83a5-40dc-a62a-0c3c8a9a66af",
         "question": "What did we build, and where does this voice go next?",
         "steps": {
           "warmup": {
-            "id": "23b91f15-85e4-4ced-9582-026e248f9bf8",
+            "id": "8ed9d235-7b1d-4ee4-a5d9-9bba3ccbecb1",
             "label": "Warm up",
             "min": 20,
             "blurb": "pre-show warm-up, welcome the audience",
             "goal": "Crews warm up, set performance roles and welcome the audience."
           },
           "learn": {
-            "id": "fe66c68d-f3f4-4108-9e8a-20a748ba825d",
+            "id": "fcdf4d14-47dc-4e74-b948-091bbf919e7e",
             "label": "Learn",
             "sub": "Showcase",
             "min": 45,
@@ -906,7 +906,7 @@
             "goal": "Every crew performs its routine and delivers its message."
           },
           "tryit": {
-            "id": "57cc0552-ef39-4662-953b-cd43a1142ef0",
+            "id": "aaef848c-3981-46a2-986f-b7c2b9080b97",
             "label": "Try it",
             "sub": "Respond",
             "min": 15,
@@ -914,7 +914,7 @@
             "goal": "Crews hear what landed and reflect on their message."
           },
           "reflect": {
-            "id": "b1602eed-ef9e-4b8d-a9dc-8d137c108269",
+            "id": "d9a41283-d6f0-49b3-9b6a-161f69889692",
             "label": "Reflect",
             "sub": "Celebrate",
             "min": 10,
