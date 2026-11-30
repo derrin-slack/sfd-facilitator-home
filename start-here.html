@@ -33,7 +33,7 @@
 <main class="wrap">
 <p class="eyebrow">New here? Start with this</p>
 <h1>Five Steps to Launch</h1>
-<p class="sub">Five quick steps. About 20 minutes.</p>
+<p class="sub">Five steps. About 35 minutes, and Step 1 saves your place.</p>
 
 <div class="prog">
 <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Steps done" id="track"><div class="fill" id="fill"></div></div>
@@ -52,11 +52,11 @@ var LINKS = {
   live: 'https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MjM=',
   steps: 'https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MTc=',
   modules: 'https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MTg=',
-  // Clubs Onboarding Session lesson, now holding Sol's 5-minute welcome video (Nov 16).
-  video: 'https://sfdclubs.disco.co/p/launch-your-sfd-club/curriculum/overview?u=439e9129-4bac-4a94-87ba-400ba17e6a4e'
+  // Facilitator Foundations, Lesson 1 (Welcome video). Released Nov 30.
+  foundations: 'https://sfdclubs.disco.co/p/launch-your-sfd-club/curriculum/overview?u=65bad9a2-da6b-4e55-8996-ffd9a8bb759a'
 };
 var STEPS = [
-  { id: 'watch', n: 1, c: 'var(--lav)', title: 'Watch the welcome', text: 'A 5-minute hello from Victoria and the SFD team, and a look at how Clubs work.', cta: 'Watch Now', href: LINKS.video },
+  { id: 'foundations', n: 1, c: 'var(--lav)', title: 'Take Facilitator Foundations', text: 'Five short lessons, about 25 minutes. Your place is saved, so you can come back any time.', cta: 'Start Course', href: LINKS.foundations },
   { id: 'hi', n: 2, c: 'var(--orange)', title: 'Say hi and save the date', text: 'Post one line in Share & Learn with your name and your Club. Then save Club Support Hours: every other Thursday, 2:30 to 4:30 PM ET.', cta: 'Say hi', href: LINKS.ask, cta2: 'See Events', href2: LINKS.live },
   { id: 'mark', n: 3, c: 'var(--cyan)', title: 'Bookmark Disco', text: 'Save this page so you can get back in one click. Press Ctrl+D, or Cmd+D on a Mac.' },
   { id: 'steps', n: 4, c: 'var(--orange)', title: 'See how a module runs', text: 'Every module runs the same way: pick, prep, teach, get help, and celebrate.', cta: 'See How', href: LINKS.steps, scroll: 'module-flow' },
