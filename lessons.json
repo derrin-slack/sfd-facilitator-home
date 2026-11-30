@@ -1101,37 +1101,37 @@
   },
   "G": {
     "count": 4,
-    "base": "https://sfdclubs.disco.co/p/module-g-speakerboxx-new-layout-draft/curriculum/overview?drawerTab=module&u=",
+    "base": "https://sfdclubs.disco.co/p/module-g-speakerboxx/curriculum/overview?drawerTab=module&u=",
     "lessons": {
       "1": {
         "name": "Sound You Can Feel",
         "minutes": 85,
-        "planId": "b9dd065b-7cea-4b2f-a623-80f3488d033b",
+        "planId": "c4e8b076-b390-47fd-8a6b-456c4dce30ce",
         "question": "How does sound, or the absence of it, change how your body feels and how you move?",
         "steps": {
           "warmup": {
-            "id": "197e3dd4-9c53-4e1a-9a7b-c05bfc9b0321",
+            "id": "149fc71d-2232-4992-a3c2-4f67e55f24c9",
             "label": "Warm up",
             "min": 25,
             "blurb": "crews and roles, feel the tone generator",
             "goal": "Crews form and girls feel sound in their bodies before any teaching."
           },
           "learn": {
-            "id": "c1b95c20-a02f-4420-a03e-956656cc63ba",
+            "id": "15ea4f6c-c825-4168-83c6-4220f9fe015d",
             "label": "Learn",
             "min": 20,
             "blurb": "infrasound video, knowledge check, debrief",
             "goal": "Girls learn what infrasound is and connect what they felt to the science."
           },
           "tryit": {
-            "id": "980ccf67-50fb-4590-92b5-abc2c3a65adc",
+            "id": "0b93dbe5-8484-4171-b42b-e3d8a74c5072",
             "label": "Try it",
             "min": 30,
             "blurb": "Jigsaw: expert groups, then teach each other",
             "goal": "Girls become experts on one sound topic and teach it to their group."
           },
           "reflect": {
-            "id": "5a123f60-98af-48d6-831f-9d0d8fc35748",
+            "id": "bb92e785-afc1-454a-af07-f969dc21a90f",
             "label": "Reflect",
             "min": 10,
             "blurb": "final discussion",
@@ -1146,32 +1146,32 @@
       "2": {
         "name": "Sound You Can Build",
         "minutes": 90,
-        "planId": "85f692d0-4036-4843-9276-12b313301f62",
+        "planId": "e9e3af44-4733-40b8-a3e7-cb2913fff780",
         "question": "If sound comes from vibration, what's the least you need to make something vibrate on command?",
         "steps": {
           "warmup": {
-            "id": "f767e4b8-89b2-43fb-98d2-135a13cbef95",
+            "id": "2ff08a36-8a5f-41c0-a54a-6190a5f87447",
             "label": "Warm up",
             "min": 10,
             "blurb": "crews and roles, what do you remember?",
             "goal": "Crews form and girls bring back what they learned about sound and the body."
           },
           "learn": {
-            "id": "16c96851-6f6a-44f2-bde7-e827848c72cb",
+            "id": "c3582a2c-5551-41ad-9ac8-ed27934439de",
             "label": "Learn",
             "min": 20,
             "blurb": "how speakers work video and notes",
             "goal": "Girls learn that every speaker has one part that vibrates to make sound."
           },
           "tryit": {
-            "id": "be0ede62-8f65-4ae9-acc0-075fbcf33d39",
+            "id": "e297265d-9161-4a7b-9292-597371cee7e6",
             "label": "Try it",
             "min": 45,
             "blurb": "build your speaker: parts 1 and 2",
             "goal": "Groups build the voice coil and speaker cone."
           },
           "reflect": {
-            "id": "24e8cbba-287b-4d86-8843-a1a14bd921c3",
+            "id": "a587996c-ec7b-4bb6-a54a-43d84747024a",
             "label": "Reflect",
             "min": 15,
             "blurb": "clean up, make a prediction",
@@ -1186,18 +1186,18 @@
       "3": {
         "name": "Speaker Showdown",
         "minutes": 85,
-        "planId": "28e4e047-c054-4820-9238-d3b48e9c810f",
+        "planId": "a40677d4-222a-4a7d-891b-e9a3c3a43e37",
         "question": "A finished speaker isn't the goal. Can you explain why it works, or why it doesn't?",
         "steps": {
           "warmup": {
-            "id": "42306984-96d9-4a86-b325-6d85f6e384f0",
+            "id": "26c0ed7b-eb29-4e89-813b-60b6fea12325",
             "label": "Warm up",
             "min": 10,
             "blurb": "crews and roles, what do you remember?",
             "goal": "Crews form and girls recall how a speaker works."
           },
           "learn": {
-            "id": "6ce9f0f5-ee9f-474c-aa72-9ddbb4e1f29c",
+            "id": "24f76bfd-c33f-40f0-8132-29352510a02c",
             "label": "Learn",
             "sub": "Finish the Build",
             "min": 40,
@@ -1205,7 +1205,7 @@
             "goal": "Groups finish building and troubleshoot their speakers."
           },
           "tryit": {
-            "id": "7ba4580e-3339-4964-a897-b3086e46fe5c",
+            "id": "25321b42-c722-4256-88dd-7ccb19613abe",
             "label": "Try it",
             "sub": "Speaker Showdown",
             "min": 25,
@@ -1213,7 +1213,7 @@
             "goal": "Every group tests its speaker and presents the design."
           },
           "reflect": {
-            "id": "8f209224-14b1-4d3b-8da6-76ca52df603c",
+            "id": "faf3c7e9-13cc-4cf0-a033-bef406f88de9",
             "label": "Reflect",
             "min": 10,
             "blurb": "final reflection, forms",
@@ -1228,32 +1228,32 @@
       "4": {
         "name": "Traditions of Sound",
         "minutes": 90,
-        "planId": "23b435e0-af45-42e9-801b-82dac2f9c5b8",
+        "planId": "0085b24c-d17f-4ba7-9b48-2c48fce2b31e",
         "question": "What if the speaker you built is a modern version of something bodies and instruments have done for centuries?",
         "steps": {
           "warmup": {
-            "id": "619c3848-1c7b-43b8-bceb-beee57f4dbad",
+            "id": "7b49a5ff-96fd-465c-879a-d27ed92efcdb",
             "label": "Warm up",
             "min": 15,
             "blurb": "crews and roles, the big connection, tradition previews",
             "goal": "Girls see that people solved the physics of sound with their bodies long ago."
           },
           "learn": {
-            "id": "3e6bd629-f4dc-4f27-8fb3-38ae878ab619",
+            "id": "4bc13f09-efed-4db7-bf6b-4b892aaf57fd",
             "label": "Learn",
             "min": 25,
             "blurb": "choose a tradition, watch, research, connect",
             "goal": "Groups find the vibrating object in their tradition and match it to a speaker part."
           },
           "tryit": {
-            "id": "4cdd3223-f6e6-4456-9458-49ddbaf80070",
+            "id": "48241b04-4ec9-4f60-90fd-fb3c34887b6b",
             "label": "Try it",
             "min": 15,
             "blurb": "build a movement exploration",
             "goal": "Groups create a 60 to 90 second movement piece that shows the physics."
           },
           "reflect": {
-            "id": "e846fa4b-f857-423c-971b-13d9568cd15f",
+            "id": "b11cfacd-71d1-4fa2-9972-ff5587e5b6b0",
             "label": "Reflect",
             "sub": "Showcase",
             "min": 35,
