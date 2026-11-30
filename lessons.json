@@ -170,37 +170,37 @@
   },
   "B": {
     "count": 4,
-    "base": "https://sfdclubs.disco.co/p/module-b-reggaeton-algorithms-virality-new-layout-draft/curriculum/overview?drawerTab=module&u=",
+    "base": "https://sfdclubs.disco.co/p/module-b-reggaeton-algorithms-virality/curriculum/overview?drawerTab=module&u=",
     "lessons": {
       "1": {
         "name": "Going Viral",
         "minutes": 90,
-        "planId": "f90d8775-dea0-455e-856e-4bd0fb8c7add",
+        "planId": "18cb80fc-81b2-43a4-8ec0-bbd1a2c0a1d6",
         "question": "What makes content go viral, and who decides what we see?",
         "steps": {
           "warmup": {
-            "id": "3467e8bb-cbb5-4fdd-bee5-79fbb9eb4d3a",
+            "id": "3f7815d8-6b61-41f5-8380-d7fed8cccfc0",
             "label": "Warm up",
             "min": 20,
             "blurb": "crews and roles, why things go viral",
             "goal": "Crews form, pick roles, and name why people share what they share."
           },
           "learn": {
-            "id": "bb103c0a-31a5-49fe-bb6f-491725cfc7c2",
+            "id": "75cd5d0e-78ad-4098-938b-fea5f4570254",
             "label": "Learn",
             "min": 40,
             "blurb": "case studies, two algorithms, PBS video",
             "goal": "Girls see how algorithms score posts, and why some push angry posts further."
           },
           "tryit": {
-            "id": "2178f65e-547a-48fa-88f5-c9aea5ecff49",
+            "id": "0d093ef7-b22b-4c6a-a86f-7ac75bfc53df",
             "label": "Try it",
             "min": 20,
             "blurb": "Canva infographic",
             "goal": "Crews make an infographic about what makes posts go viral, or how algorithms can do harm."
           },
           "reflect": {
-            "id": "37c744e2-9fb4-4011-9ce3-98d367d73b64",
+            "id": "6d7a2fcf-24dc-458c-ac94-c032fd256b33",
             "label": "Reflect",
             "min": 10,
             "blurb": "gallery walk",
@@ -215,32 +215,32 @@
       "2": {
         "name": "Not So Despacito",
         "minutes": 90,
-        "planId": "f3fef80d-c930-49da-af2d-4ba39f407a47",
+        "planId": "138cc67e-866d-4399-8979-5496a578cfd4",
         "question": "How do algorithms shape who becomes famous?",
         "steps": {
           "warmup": {
-            "id": "45522d76-f609-40ac-a5f7-cf88068aea0e",
+            "id": "e6bd50c0-df7b-46dc-91ee-beb62fa9fa17",
             "label": "Warm up",
             "min": 12,
             "blurb": "role rotation, Just Dance",
             "goal": "Crews rotate roles, dance to Despacito and ask why it went viral."
           },
           "learn": {
-            "id": "36b2d684-db16-4ce1-9c77-b3a07f3cfdbe",
+            "id": "1db6176d-417a-476a-9df5-7d903911b8f3",
             "label": "Learn",
             "min": 30,
             "blurb": "TikTok hits, the project, Reggaeton",
             "goal": "Girls see who shapes a viral hit, choose a driving question and learn where Reggaeton comes from."
           },
           "tryit": {
-            "id": "fe397033-7ef0-4ae9-aa32-95805016a9fa",
+            "id": "bf08d97f-2040-4a4c-b2b4-f5bbea6ed8f8",
             "label": "Try it",
             "min": 35,
             "blurb": "three Reggaeton moves",
             "goal": "Every girl learns three Reggaeton moves, and each crew shows one."
           },
           "reflect": {
-            "id": "22ba9635-632a-4dc2-896e-40d6b7c7277f",
+            "id": "d0396aba-9571-470f-b22a-db6bbfd40dd2",
             "label": "Reflect",
             "min": 13,
             "blurb": "video brainstorm",
@@ -255,32 +255,32 @@
       "3": {
         "name": "Tune the Feed",
         "minutes": 90,
-        "planId": "f08b1164-f71d-4a11-aed2-13e138e89547",
+        "planId": "e89ef29d-438b-424e-a4c7-969fe368dce2",
         "question": "If you built the algorithm, what would your feed look like?",
         "steps": {
           "warmup": {
-            "id": "00f523ec-24f2-4129-af70-2689ac507b9a",
+            "id": "67cba2ba-8c07-486c-b1fe-a108837484b8",
             "label": "Warm up",
             "min": 12,
             "blurb": "role rotation, what's in your feed",
             "goal": "Crews rotate roles and notice what their feeds show them."
           },
           "learn": {
-            "id": "0c68bd25-262d-420f-a04c-72e180cafbe3",
+            "id": "a920eb68-2b9f-4e74-8416-1d8379adda51",
             "label": "Learn",
             "min": 13,
             "blurb": "signals times weights",
             "goal": "Girls learn that a feed ranks posts by signals times weights, and that the platform picks the weights."
           },
           "tryit": {
-            "id": "80ad85b9-3133-46b2-8e2b-fe63669b2aaf",
+            "id": "b6d7dde7-7104-4d0e-985e-cfc3d547cc72",
             "label": "Try it",
             "min": 45,
             "blurb": "card sort, Teachable Machine",
             "goal": "Crews design and test their own algorithm, then train an AI to sort posts."
           },
           "reflect": {
-            "id": "6b4d3517-9c30-4c3d-a4a3-53e022930bb7",
+            "id": "ccf01762-ed30-4043-ad23-e640e62d1c5b",
             "label": "Reflect",
             "min": 20,
             "blurb": "what feeds should reward, 3-2-1",
@@ -295,18 +295,18 @@
       "4": {
         "name": "Improving Algorithms Showcase",
         "minutes": 90,
-        "planId": "c80dc700-1fbc-40cf-a8e6-c9468f97eac3",
+        "planId": "946ceaa2-2a71-47d9-a58e-71cfe86c2c25",
         "question": "How do we share a message about algorithms in a short video?",
         "steps": {
           "warmup": {
-            "id": "54595f31-cda8-4bec-9568-141d29e20030",
+            "id": "bbb0ec64-d55c-47e4-a25d-f71545ae1529",
             "label": "Warm up",
             "min": 10,
             "blurb": "showcase roles, Just Dance, the brief",
             "goal": "Crews take showcase roles, warm up and hear the video brief."
           },
           "learn": {
-            "id": "ed8234a3-0e42-469c-b28e-309ede4b83d8",
+            "id": "f8128095-71c0-4b56-8b6f-c81ed99175d3",
             "label": "Learn",
             "sub": "Film",
             "min": 50,
@@ -314,7 +314,7 @@
             "goal": "Crews plan their video panel by panel, then film it."
           },
           "tryit": {
-            "id": "146fde02-06a0-4015-95cd-ed5231467c3e",
+            "id": "19794649-778b-4cb5-8582-02f34f8177aa",
             "label": "Try it",
             "sub": "Showcase",
             "min": 20,
@@ -322,7 +322,7 @@
             "goal": "Every crew premieres its video and explains its message."
           },
           "reflect": {
-            "id": "b612e731-0662-474d-8c4b-30645779578d",
+            "id": "f8f0388d-c023-4776-a749-69ad71dc3452",
             "label": "Reflect",
             "sub": "Celebrate",
             "min": 10,
