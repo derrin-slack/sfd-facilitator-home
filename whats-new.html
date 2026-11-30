@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coming November 30</title>
+<title>What changed</title>
 <link rel="stylesheet" href="sfd.css">
 <style>
 .list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
@@ -27,9 +27,9 @@ summary:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 <body>
 <div class="bar" aria-hidden="true"></div>
 <main class="wrap">
-<p class="eyebrow" style="color:var(--pinkText)">Coming November 30</p>
-<h1>Here's what's new, and why</h1>
-<p class="sub">Clearer lesson pages, simpler navigation, and updates to support your facilitation. Open each one for a closer look.</p>
+<p class="eyebrow" style="color:var(--pinkText)">Live now</p>
+<h1>What changed, and why</h1>
+<p class="sub">Your modules just got an update: clearer lesson pages, simpler navigation, and new tools to support your facilitation. Open each one to see what changed and how it helps you.</p>
 <ul class="list" id="list"></ul>
 </main>
 <script>
@@ -43,11 +43,13 @@ var ITEMS = [
   { c: 'var(--lav)', t: 'Simpler lesson pages', img: 'simple-lesson', alt: 'A lesson page with Do this steps, a video and a Dance to STEM link',
     what: 'Set up, Do this and Say this, with a time for every step and a Dance to STEM link.', why: 'Less reading, more teaching.' },
   { c: 'var(--orange)', t: 'More printables', img: 'printables', alt: 'The Printables page with print-in-one-click cards',
-    what: 'Pathway Passports, Milestone Stickers, Crew Role Cards and the Club Tracker join the Printables page.', why: 'Everything you print lives in one place.' },
+    what: 'Pathway Passports, Milestone Stickers, Crew Role Cards and the Club Tracker are now on the Printables page.', why: 'Everything you print lives in one place.' },
   { c: 'var(--pink)', t: 'Pathway Milestone badges', img: 'milestones', alt: 'Celebrate Milestones page with a module sticker and four crew role stickers',
     what: 'Girls earn a sticker for each module and each crew role. A page in every module shows what to watch for, and when.', why: 'You can recognize growth on the spot.' },
   { c: 'var(--cyan)', t: 'The SFD Innovator Pathway', img: 'pathway', alt: 'Five steps guide: Set up, Watch and listen, Sticker, Check the box, Celebrate',
-    what: 'Five steps you repeat in every module, from set up to celebrate, building to an SFD Innovator certificate.', why: 'Your girls see their progress across the whole year.' }
+    what: 'Five steps you repeat in every module, from set up to celebrate, building to an SFD Innovator certificate.', why: 'Your girls see their progress across the whole year.' },
+  { c: 'var(--lav)', t: 'Two quick surveys to close each module', img: 'surveys', alt: 'Wrap up and celebrate cards: Club Student Survey, Post-Module Survey and SFD Innovator Certificate',
+    what: 'Girls take the Club Student Survey and you take the Post-Module Survey. The old post-program surveys are retired.', why: 'Fewer forms, and both links live on the Printables page.' }
 ];
 var list = document.getElementById('list');
 ITEMS.forEach(function (it, i) {
@@ -59,7 +61,7 @@ ITEMS.forEach(function (it, i) {
   var inner = document.createElement('div'); inner.className = 'inner';
   var img = document.createElement('img'); img.src = 'files/whats-new/' + it.img + '.jpg'; img.alt = it.alt; img.loading = 'lazy';
   var txt = document.createElement('div'); txt.className = 'txt';
-  txt.innerHTML = '<div><span class="lbl" style="color:var(--cyan)">WHAT’S NEW</span><p class="w"></p></div><div><span class="lbl" style="color:var(--pinkText)">WHY IT HELPS</span><p class="y" style="color:var(--soft)"></p></div>';
+  txt.innerHTML = '<div><span class="lbl" style="color:var(--cyan)">WHAT CHANGED</span><p class="w"></p></div><div><span class="lbl" style="color:var(--pinkText)">WHY IT HELPS</span><p class="y" style="color:var(--soft)"></p></div>';
   txt.querySelector('.w').textContent = it.what; txt.querySelector('.y').textContent = it.why;
   inner.appendChild(img); inner.appendChild(txt);
   d.appendChild(s); d.appendChild(inner); li.appendChild(d); list.appendChild(li);

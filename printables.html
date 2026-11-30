@@ -37,7 +37,7 @@ a.card2:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 <main class="wrap">
 <p class="eyebrow" id="ey">Print and go</p>
 <h1 id="ttl">Printables</h1>
-<p class="sub">Click a card to open it. Everything happens in your Club. Nothing to log, upload or send in. Cards marked <span class="tag">NOV 30</span> arrive with the updated modules.</p>
+<p class="sub">Click a card to open it. Everything happens in your Club. Nothing to log, upload or send in.</p>
 <div id="groups"></div>
 </main>
 <script>
@@ -68,23 +68,23 @@ var GROUPS = [
     { t: 'Module B Card Sort', d: 'Why Things Go Viral (Lesson 1). Cut-apart cards and an answer key, plus a page for grades 11 and 12.', icon: 'cards', go: 'Open PDF', href: 'files/sfd-module-b-card-sort.pdf' }
   ] },
   { title: 'Print for your Club', c: 'var(--orange)', note: 'Print these before Module 1.', items: [
-    { soon: true, t: 'Pathway Passport', d: 'One per girl. Hers to keep.', icon: 'passport', go: 'Open PDF', href: D('1e8gAQhYP3gwQEkYWApJToESQQOd3_7mz') },
-    { soon: true, t: 'Milestone Stickers', d: 'Print on Avery 6450 (1 inch) and 22807 (2 inch) round labels.', icon: 'sticker', go: 'Open PDF', href: D('1l4ZCwmXeulSACpHR_WvidrHsTJeTxJKj') },
-    { soon: true, t: 'Role Lanyard Cards', d: 'One set per crew.', icon: 'lanyard', go: 'Open PDF', href: D('1lqvnToNW92xC4gD-fChfWJCixYfgCF-P') },
+    { t: 'Pathway Passport', d: 'One per girl. Hers to keep.', icon: 'passport', go: 'Open PDF', href: D('1e8gAQhYP3gwQEkYWApJToESQQOd3_7mz') },
+    { t: 'Milestone Stickers', d: 'Print on Avery 6450 (1 inch) and 22807 (2 inch) round labels.', icon: 'sticker', go: 'Open PDF', href: D('1l4ZCwmXeulSACpHR_WvidrHsTJeTxJKj') },
+    { t: 'Role Lanyard Cards', d: 'One set per crew.', icon: 'lanyard', go: 'Open PDF', href: D('1lqvnToNW92xC4gD-fChfWJCixYfgCF-P') },
     { t: 'Media Release', d: 'One per girl. Her parent or guardian chooses yes or no to photos and video.', icon: 'camera', go: 'Open PDF', href: 'files/sfd-media-release.pdf' },
-    { soon: true, t: 'Club Tracker', d: 'A Google Sheet that counts for you. Make your own copy. Needs a Google account.', icon: 'sheet', go: 'Make a copy', href: 'https://docs.google.com/spreadsheets/d/1wbdRNiXUiJjmzWQQBfeAx1ZXFonrgFxC4Ens494OV-4/copy' },
-    { soon: true, t: 'Club Tracker (paper)', d: 'Prefer paper? Print this one instead.', icon: 'printer', go: 'Open PDF', href: D('1hbrnJCqvVgVshUy6cUM8lpIN5y_QD2ya') }
+    { t: 'Club Tracker', d: 'A Google Sheet that counts for you. Make your own copy. Needs a Google account.', icon: 'sheet', go: 'Make a copy', href: 'https://docs.google.com/spreadsheets/d/1wbdRNiXUiJjmzWQQBfeAx1ZXFonrgFxC4Ens494OV-4/copy' },
+    { t: 'Club Tracker (paper)', d: 'Prefer paper? Print this one instead.', icon: 'printer', go: 'Open PDF', href: D('1hbrnJCqvVgVshUy6cUM8lpIN5y_QD2ya') }
   ] },
   { title: 'How the Pathway works', c: 'var(--pink)', note: 'Quick guides for you, your team and families.', items: [
-    { soon: true, t: 'Your Five Steps', d: 'Running the Innovator Pathway, on one page.', icon: 'steps', go: 'Open PDF', href: D('1tFT7N9o0RVCOWF3tgpRBuL0U7pMOs94P') },
-    { soon: true, t: 'Milestone Guide', d: 'Every milestone at a glance.', icon: 'list', go: 'Open PDF', href: D('1QhzjXgYr4fF94WUatiDzXABlyo_c3SWy') },
-    { soon: true, t: 'Map for Your Team', d: 'What happens when, for facilitators, staff and partners.', icon: 'map', go: 'Open PDF', href: D('1tQLr59XmTWkb2dkNNR-iTPlJ6xNzD_7X') },
-    { soon: true, t: 'Map for Families', d: 'Share it with girls and their families.', icon: 'map', go: 'Open PDF', href: D('1-wQwXWgBBccWSlQlMxUzJDjmaUjyJjm7') }
+    { t: 'Your Five Steps', d: 'Running the Innovator Pathway, on one page.', icon: 'steps', go: 'Open PDF', href: D('1tFT7N9o0RVCOWF3tgpRBuL0U7pMOs94P') },
+    { t: 'Milestone Guide', d: 'Every milestone at a glance.', icon: 'list', go: 'Open PDF', href: D('1QhzjXgYr4fF94WUatiDzXABlyo_c3SWy') },
+    { t: 'Map for Your Team', d: 'What happens when, for facilitators, staff and partners.', icon: 'map', go: 'Open PDF', href: D('1tQLr59XmTWkb2dkNNR-iTPlJ6xNzD_7X') },
+    { t: 'Map for Families', d: 'Share it with girls and their families.', icon: 'map', go: 'Open PDF', href: D('1-wQwXWgBBccWSlQlMxUzJDjmaUjyJjm7') }
   ] },
   { title: 'Wrap up and celebrate', c: 'var(--cyan)', note: 'Two quick surveys at the end of every module, plus a certificate for each new SFD Innovator.', items: [
     { t: 'Club Student Survey', d: 'Students take this. It is how SFD gets the Impact Index.', icon: 'survey', go: 'Open survey', href: 'https://stemfromdance.jotform.com/260905277241860' },
     { t: 'Post-Module Survey', d: 'For you, the facilitator. Tell SFD how the module went.', icon: 'chat', go: 'Open survey', href: 'https://stemfromdance.jotform.com/260894470706868' },
-    { soon: true, t: 'SFD Innovator Certificate', d: 'Optional. Make your own copy, type over the [brackets], then print it for her. Needs a Google account.', icon: 'award', go: 'Make a copy', href: 'https://docs.google.com/document/d/1Tz7e69TitPfGaO0ugsnaAhgH4IzqoxHdOjejykQ_syY/copy' }
+    { t: 'SFD Innovator Certificate', d: 'Optional. Make your own copy, type over the [brackets], then print it for her. Needs a Google account.', icon: 'award', go: 'Make a copy', href: 'https://docs.google.com/document/d/1Tz7e69TitPfGaO0ugsnaAhgH4IzqoxHdOjejykQ_syY/copy' }
   ] }
 ];
 var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
