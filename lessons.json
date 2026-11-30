@@ -931,37 +931,37 @@
   },
   "F": {
     "count": 4,
-    "base": "https://sfdclubs.disco.co/p/module-f-no-breath-no-justice-new-layout-draft/curriculum/overview?drawerTab=module&u=",
+    "base": "https://sfdclubs.disco.co/p/module-f-no-breath-no-justice/curriculum/overview?drawerTab=module&u=",
     "lessons": {
       "1": {
         "name": "And Breathe",
         "minutes": 85,
-        "planId": "30eadf9e-98b1-4aa2-b11d-4f95050c06c1",
+        "planId": "286b56f7-2c14-4325-be92-998e04ede6a7",
         "question": "What parts of your body work together to help you breathe, and how does dancing change that?",
         "steps": {
           "warmup": {
-            "id": "73b457de-9d1c-4ba7-8cf5-1b07a3103607",
+            "id": "3ba1ab95-5c60-4b33-8846-21227e70c509",
             "label": "Warm up",
             "min": 20,
             "blurb": "crews and roles, Just Dance, what helps us breathe",
             "goal": "Crews form, dance and notice what their bodies do when they breathe hard."
           },
           "learn": {
-            "id": "2f63139b-8dd2-4731-a497-f426aebdb81a",
+            "id": "1da0e206-8b73-4a8b-964d-380a41af0152",
             "label": "Learn",
             "min": 10,
             "blurb": "respiratory system video, knowledge check",
             "goal": "Girls learn the main parts of the respiratory system."
           },
           "tryit": {
-            "id": "32eba44f-6084-4743-9bec-46ed614556aa",
+            "id": "8cdc1908-01e3-425a-9499-b3343edc4cbf",
             "label": "Try it",
             "min": 40,
             "blurb": "build a lung model",
             "goal": "Pairs build a working model of the respiratory system."
           },
           "reflect": {
-            "id": "df64f592-942b-403a-b9d7-6e205bd6deb9",
+            "id": "32adf14c-47b0-4ab5-9d3d-bf8df6691eaf",
             "label": "Reflect",
             "min": 15,
             "blurb": "gallery walk, think pair share",
@@ -976,32 +976,32 @@
       "2": {
         "name": "Out of Breath",
         "minutes": 90,
-        "planId": "8d248b07-8d3e-45b5-9bca-71dbadd3f33a",
+        "planId": "d96ac4c2-0dc9-4bd5-8e22-139a0417afa1",
         "question": "If dance changes how hard your body works, can you design an experiment to prove it?",
         "steps": {
           "warmup": {
-            "id": "519a0038-24eb-4a6a-bab6-3627f95a4132",
+            "id": "a234ac9b-e373-45c6-be4a-45529a58b1ed",
             "label": "Warm up",
             "min": 15,
             "blurb": "role rotation, resting rate, Waka Waka",
             "goal": "Girls measure their resting breathing rate and compare it after dancing."
           },
           "learn": {
-            "id": "ffd81aea-9e53-440d-9bb7-8b031dbe255c",
+            "id": "617634e4-b019-457c-b213-fd869f75d34a",
             "label": "Learn",
             "min": 10,
             "blurb": "heart and lung connection",
             "goal": "Girls learn how the heart and lungs work as a team."
           },
           "tryit": {
-            "id": "c7db52ed-9568-4c50-a044-417208964529",
+            "id": "027b4f3f-7e94-4807-8126-c379858bd74f",
             "label": "Try it",
             "min": 50,
             "blurb": "design the experiment, collect data, graph",
             "goal": "Groups design and run an experiment, then graph the results."
           },
           "reflect": {
-            "id": "6963f1c9-58c8-41b8-be8b-46b1b182ded7",
+            "id": "340142ac-3a31-4a4c-880a-7eaeb1c646d1",
             "label": "Reflect",
             "min": 15,
             "blurb": "I used to think, now I think",
@@ -1016,32 +1016,32 @@
       "3": {
         "name": "No Breath, No Justice",
         "minutes": 90,
-        "planId": "5dbca178-6051-44ee-a004-4f8ea6bf6057",
+        "planId": "dedb7de3-1836-4cdc-848a-0bb9f4eb0ac2",
         "question": "Why do some communities have less clean air, and what can dance do about it?",
         "steps": {
           "warmup": {
-            "id": "d8c18cf8-c640-45fd-824e-44fc92ae65b2",
+            "id": "98885524-1625-490d-b287-60e711f476c2",
             "label": "Warm up",
             "min": 15,
             "blurb": "role rotation, Just Dance with a straw",
             "goal": "Girls feel what restricted breathing is like while they dance."
           },
           "learn": {
-            "id": "0952acbe-8b68-4fd6-93ed-b2d88291a2ce",
+            "id": "db598d42-a350-4f50-9470-19ac5f5a5fcf",
             "label": "Learn",
             "min": 20,
             "blurb": "what's in the air, AQI model",
             "goal": "Girls learn what's in the air and what changes the Air Quality Index."
           },
           "tryit": {
-            "id": "ae489fa2-6b66-416f-9c3c-7985d80c7587",
+            "id": "a295d31c-cbc9-4b5c-bfac-2d32ef80fb8c",
             "label": "Try it",
             "min": 25,
             "blurb": "choose a source, mind map, I used to think",
             "goal": "Girls study real evidence about air, race and poverty and map what they learn."
           },
           "reflect": {
-            "id": "cf4ca2b0-f85e-428a-849a-df5fbcdcad96",
+            "id": "bbe33c2c-3083-4a5d-8bdd-ac0a604c6074",
             "label": "Reflect",
             "sub": "Plan",
             "min": 30,
@@ -1057,18 +1057,18 @@
       "4": {
         "name": "Just Dance",
         "minutes": 90,
-        "planId": "3a306b18-16b9-4ce5-9ff9-588fccc69410",
+        "planId": "94c784b3-9d04-4da9-8aa7-2409928240bc",
         "question": "What does it look like when science becomes art, and art becomes advocacy?",
         "steps": {
           "warmup": {
-            "id": "8c7c4f03-993d-4dd8-9494-ba1aabec2c54",
+            "id": "41b3ced7-d804-4c0f-969c-1cd6378113c3",
             "label": "Warm up",
             "min": 10,
             "blurb": "role rotation, warm-up dance",
             "goal": "Crews set roles and warm up for performance day."
           },
           "learn": {
-            "id": "2aeb0d98-0b9c-495f-adcc-d97de54580cb",
+            "id": "4a363af3-b65a-462c-ad65-a5f463a3ec6c",
             "label": "Learn",
             "sub": "Storyboard",
             "min": 15,
@@ -1076,7 +1076,7 @@
             "goal": "Each group storyboards its routine before anyone moves."
           },
           "tryit": {
-            "id": "cc4008e7-297b-4d0e-ad4c-53e437bc33ce",
+            "id": "74fc9a06-3ff0-4807-b19d-91784067ff24",
             "label": "Try it",
             "sub": "Build and refine",
             "min": 40,
@@ -1084,7 +1084,7 @@
             "goal": "Groups build the routine, get peer feedback and polish it."
           },
           "reflect": {
-            "id": "9e587824-fc5e-4657-8a0c-6f666d72a73b",
+            "id": "edc0ef41-e223-465f-93b8-fa4dea440ba8",
             "label": "Reflect",
             "sub": "Perform",
             "min": 25,
