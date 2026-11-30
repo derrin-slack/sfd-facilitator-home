@@ -27,8 +27,8 @@
             "id": "ea82e3dd-c490-461b-99fe-0b3e62b585b2",
             "label": "Try it",
             "min": 50,
-            "blurb": "How AI Works video, Semantris, MusicFX",
-            "goal": "Girls see that AI learns from patterns, then test it with Semantris and a first MusicFX track."
+            "blurb": "How AI Works video, Semantris, Flow Music",
+            "goal": "Girls see that AI learns from patterns, then test it with Semantris and a first Flow Music track."
           },
           "reflect": {
             "id": "a7d82559-bbda-4e7d-838f-0ae3547be397",
@@ -67,7 +67,7 @@
             "id": "80d81dee-2fd7-4a72-802c-dffca0df1023",
             "label": "Try it",
             "min": 45,
-            "blurb": "MusicFX rounds, Afrobeats track",
+            "blurb": "Flow Music rounds, Afrobeats track",
             "goal": "Crews revise their prompts and make the Afrobeats track they'll dance to in Lesson 4."
           },
           "reflect": {
