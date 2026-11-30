@@ -32,5 +32,12 @@ a.bk:hover .btn{background:var(--cyan);border-color:var(--cyan)}
 </div>
 <span class="btn">Back to For You ↗</span>
 </a>
+<script>
+// ?end=foundations: the closing banner at the end of Facilitator Foundations, Lesson 5.
+if (/[?&]end=foundations/.test(location.search)) {
+  document.querySelector('.k').textContent = 'Step 1 of 5 · Facilitator Foundations';
+  document.querySelector('.h').textContent = 'All done? Back to your Five Steps.';
+}
+</script>
 </body>
 </html>
