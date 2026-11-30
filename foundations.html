@@ -119,7 +119,8 @@ function body3(){
  '<div class="sec"><p class="k p">Every module runs the same way</p><div class="steps">'+steps.map(function(s,i){return '<div class="st" style="border-top-color:'+s[2]+'"><p class="n" style="color:'+s[2]+'">'+(i+1)+'</p><h3>'+s[0]+'</h3><p>'+s[1].charAt(0).toUpperCase()+s[1].slice(1)+'</p></div>'}).join('')+'</div></div>'+
  '<div class="call"><h3>Along the way</h3><p>Girls track their progress in a <b>Pathway Passport</b> and earn milestones. At the end of each module, girls take a short survey and you fill out the Post-Module Survey.</p></div>';
 }
-var html = part==='body' ? (n==='3'?body3():body2()) : header();
+var bodyFn = n==='3'?body3:body2;
+var html = part==='body' ? bodyFn() : part==='all' ? header()+'<div style="height:28px"></div>'+bodyFn() : header();
 document.getElementById('app').innerHTML=html;
 </script>
 </body>
