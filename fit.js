@@ -9,6 +9,8 @@
     de.style.zoom = '';
     var h = Math.max(de.scrollHeight, document.body.scrollHeight), room = window.innerHeight;
     var w = Math.max(de.scrollWidth, document.body.scrollWidth), wide = window.innerWidth;
+    var links = document.querySelectorAll('a,button');
+    for (var i = 0; i < links.length; i++) { w = Math.max(w, Math.ceil(links[i].getBoundingClientRect().right) + 1); }
     var z = Math.min(1, room / h, wide / w);
     if (z < 0.999) { de.style.zoom = Math.max(0.6, z).toFixed(3); }
   }
