@@ -15,6 +15,9 @@ html.bare,html.bare body{background:transparent}
 html.bare .bar,html.bare .head,html.bare .note{display:none}
 html.bare .wrap{max-width:none;padding:0}
 html.bare .vid{border:0}
+/* Fit the player to the frame's height too, so it never scrolls when Disco makes the block wider */
+html.bare body{overflow:hidden}
+html.bare .vid{width:min(100vw,calc(100vh * 16 / 9));height:auto;margin:0 auto}
 </style>
 </head>
 <body>
