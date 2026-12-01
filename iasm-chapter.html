@@ -39,7 +39,7 @@ html.bare .vid{width:min(100vw,calc(100vh * 16 / 9));height:auto;margin:0 auto}
 var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
 if ((framed && !/[?&]head/.test(location.search)) || /[?&]bare/.test(location.search)) { document.documentElement.classList.add('bare'); }
 
-var CH = { 1: 'Start Here: You Don\u2019t Need Every Document' };
+var CH = { 1: 'Start Here: You Don\u2019t Need Every Document', 2: 'How Every Module Is Built', 3: 'Track 1 or Track 2: Pick Your Guide', 4: 'Inside a Lesson', 5: 'For Your Students: E-Guides and Workbooks', 6: 'Printables and Supplies', 7: 'Crew Roles, Passports and Lanyards', 8: 'Close Out and Celebrate', 9: 'Where to Get Help' };
 var n = (location.search.match(/[?&]ch=(\d+)/) || [0, '1'])[1];
 document.getElementById('ttl').textContent = 'Chapter ' + n + ': ' + (CH[n] || '');
 var v = document.getElementById('v');
