@@ -8,7 +8,7 @@
 <style>
 html,body{overflow:hidden}
 .v{position:relative;padding:20px 20px 22px;max-width:900px;margin:0 auto}
-.v video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:2px solid var(--line)}
+.v video{display:block;width:100%;margin:0 auto;aspect-ratio:16/9;background:#000;border:2px solid var(--line)}
 .v .row{margin-bottom:12px;justify-content:space-between}
 .v h2{font-size:clamp(22px,3vw,30px)}
 </style>
@@ -23,5 +23,10 @@ html,body{overflow:hidden}
 <source src="SFD-Module-Tour.mp4?v=2" type="video/mp4">
 </video>
 </div>
+<script>
+// Keep the whole player inside the Disco block at any width: cap its width by the height left in the frame.
+function fitVideo(){var v=document.querySelector('.v video');if(!v)return;v.style.maxWidth='none';var top=v.getBoundingClientRect().top;var room=window.innerHeight-top-24;v.style.maxWidth=Math.max(240,Math.floor((room-4)*16/9)+4)+'px';}
+window.addEventListener('resize',fitVideo);fitVideo();
+</script>
 </body>
 </html>
