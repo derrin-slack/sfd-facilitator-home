@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep going</title>
+<link rel="stylesheet" href="sfd.css">
+<style>
+html,body{background:transparent}
+body{overflow:hidden}
+.box{background:var(--black);border:2px solid var(--line);border-top:8px solid var(--cyan);padding:22px 24px 24px;display:flex;flex-direction:column;gap:16px}
+.k{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:6px}
+.ttl{font-family:var(--head);font-weight:700;font-size:clamp(24px,3.4vw,30px);line-height:1.05}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{display:flex;flex-direction:column;gap:10px;background:#16121A;border:1px solid var(--line);border-top:6px solid var(--c);padding:16px}
+.card h3{font-family:var(--head);font-size:20px;margin:0}
+.card p{font-size:15px;line-height:1.45;color:var(--soft);flex:1 1 auto}
+.card .btn{align-self:flex-start;min-height:40px;padding:8px 14px;font-size:14px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}.box{padding:18px 16px 18px}}
+</style>
+</head>
+<body>
+<section class="box" aria-labelledby="ttl">
+  <div>
+    <p class="k">Inside an SFD Module · Quick links</p>
+    <h2 class="ttl" id="ttl">Keep going</h2>
+  </div>
+  <div class="cards">
+    <div class="card" style="--c:var(--orange)">
+      <h3>Facilitator Foundations</h3>
+      <p>Revisit the five Start Here lessons, from the onboarding session to a positive learning space.</p>
+      <a class="btn" href="https://sfdclubs.disco.co/p/launch-your-sfd-club/dashboard" target="_top">Foundations</a>
+    </div>
+    <div class="card" style="--c:var(--pink)">
+      <h3>Printables</h3>
+      <p>Planning guides, supply lists and your Innovator Pathway printables, all in one place.</p>
+      <a class="btn" href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MTk=" target="_top">Printables</a>
+    </div>
+    <div class="card" style="--c:var(--cyan)">
+      <h3>Ask SFD</h3>
+      <p>Post your question and a real person from the SFD team will answer.</p>
+      <a class="btn" href="https://sfdclubs.disco.co/channel/Q2hhdENoYW5uZWw6OTU0NjE=" target="_top">Ask SFD</a>
+    </div>
+  </div>
+</section>
+<script src="fit.js"></script>
+</body>
+</html>

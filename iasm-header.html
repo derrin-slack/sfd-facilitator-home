@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside an SFD Module quick links</title>
+<link rel="stylesheet" href="sfd.css">
+<style>
+html,body{background:transparent}
+body{overflow:hidden}
+.hd{background:var(--black);border:2px solid var(--line);border-top:8px solid var(--pink);padding:24px 28px 26px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 24px}
+.k{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px}
+.ttl{font-family:var(--head);font-weight:700;font-size:clamp(26px,3.6vw,34px);line-height:1.02}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btns .btn{min-height:40px;padding:8px 14px;font-size:14px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:760px){ol{grid-template-columns:1fr}}
+ol a{display:flex;align-items:center;gap:16px;background:#16121A;border:1px solid var(--line);padding:11px 16px;color:var(--text);text-decoration:none}
+ol a:hover{border-color:var(--cyan)}
+ol a:hover .nm{color:var(--cyan)}
+.n{flex:0 0 40px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:var(--black);font-family:var(--head);font-weight:700;font-size:22px}
+.nm{flex:1 1 auto;min-width:0;font-weight:700;font-size:16px;line-height:1.25}
+.tm{flex:0 0 auto;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;background:linear-gradient(45deg,var(--orange),var(--pink));padding:14px 20px;color:var(--black);font-weight:700}
+.ft b{font-size:18px}
+.ft a{color:var(--black);font-size:15px;text-underline-offset:3px}
+@media (max-width:640px){.hd{padding:20px 16px 20px}.nm{font-size:16px}.tm{display:none}.n{flex-basis:34px;width:34px;height:34px;font-size:19px}.ft b{font-size:16px}}
+</style>
+</head>
+<body>
+<section class="hd" aria-labelledby="ttl">
+<div class="top">
+  <div>
+    <p class="k">Inside an SFD Module · Go deeper</p>
+    <h2 class="ttl" id="ttl">Nine short videos, about 9 minutes</h2>
+  </div>
+  <div class="btns">
+    <a class="btn" href="https://sfdclubs.disco.co/home" target="_top">Home</a>
+    <a class="btn ghost" href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MTk=" target="_top">Printables</a>
+    <a class="btn ghost" href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODQyNzM=" target="_top">Take a Tour</a>
+  </div>
+</div>
+<ol id="lessons"></ol>
+<div class="ft">
+  <b>Watch all nine, then finish the Quick Check to earn your certificate.</b>
+  <a href="https://sfdclubs.disco.co/page-app/UHJvZHVjdEFwcDozODI2MjM=" target="_top">Register for the next Club Support Hours session.</a>
+</div>
+</section>
+<script>
+var L = 'https://sfdclubs.disco.co/p/inside-an-sfd-module/curriculum/overview?u=';
+var lessons = [
+  ['#FF5700', 'Start Here: You Don\u2019t Need Every Document', 'Watch · 1 min', '22ee0ef2-9a23-4cf2-acf3-7a57e956bb32'],
+  ['#DA328A', 'How Every Module Is Built', 'Watch · 1 min', '3c43b197-dac5-452b-8262-adf278ec3b6c'],
+  ['#70E2F7', 'Track 1 or Track 2: Pick Your Guide', 'Watch · 1 min', 'a9078ef0-3cf4-4427-8913-dfee956150ac'],
+  ['#EBB1F4', 'Inside a Lesson', 'Watch · 1 min', 'bceffd8c-c06a-4d03-a725-d264b4be06fc'],
+  ['#FF5700', 'For Your Students: E-Guides and Workbooks', 'Watch · 1 min', '42d896c7-50fd-4607-a276-290f6e8e3551'],
+  ['#DA328A', 'Printables and Supplies', 'Watch · 1 min', 'e94a3703-5c5c-408c-b113-94fd00a747c1'],
+  ['#70E2F7', 'Crew Roles, Passports and Lanyards', 'Watch · 1 min', 'a61200b6-1f40-495d-b810-7d24e5e91554'],
+  ['#EBB1F4', 'Close Out and Celebrate', 'Watch · 1 min', 'd3248bff-34d0-45e4-93ea-f231f179ba3d'],
+  ['#FF5700', 'Where to Get Help', 'Watch · 1 min', 'c734de17-8819-4a87-a4a9-cee8da3a8299'],
+  ['#FCF6F5', 'Quick Check', 'Certificate', 'e10c5e9a-14a6-43ff-9f9e-3d612809bab9']
+];
+var ol = document.getElementById('lessons');
+lessons.forEach(function (l, i) {
+  var li = document.createElement('li');
+  li.innerHTML = '<a href="' + L + l[3] + '" target="_top"><span class="n" style="background:' + l[0] + '">' + (i < 9 ? i + 1 : '\u2713') + '</span><span class="nm">' + l[1] + '</span><span class="tm">' + l[2] + '</span></a>';
+  ol.appendChild(li);
+});
+</script>
+<script src="fit.js"></script>
+</body>
+</html>
