@@ -8,7 +8,9 @@
   function fit() {
     de.style.zoom = '';
     var h = Math.max(de.scrollHeight, document.body.scrollHeight), room = window.innerHeight;
-    if (h > room + 1) { de.style.zoom = Math.max(0.6, room / h).toFixed(3); }
+    var w = Math.max(de.scrollWidth, document.body.scrollWidth), wide = window.innerWidth;
+    var z = Math.min(1, room / h, wide / w);
+    if (z < 0.999) { de.style.zoom = Math.max(0.6, z).toFixed(3); }
   }
   de.style.overflow = 'hidden';
   window.addEventListener('load', fit); window.addEventListener('resize', fit);
