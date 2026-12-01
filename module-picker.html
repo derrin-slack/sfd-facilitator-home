@@ -14,7 +14,7 @@ legend{font:700 18px var(--head);margin-bottom:10px}
 .chip label{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid var(--line);background:var(--card);font-weight:700;cursor:pointer}
 .chip input:checked+label{background:var(--text);color:var(--black);border-color:var(--text)}
 .chip input:focus-visible+label{outline:3px solid var(--cyan);outline-offset:2px}
-.results{margin-top:24px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.results{margin-top:24px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .mod{background:var(--card);border:2px solid var(--line);border-top:8px solid var(--c);padding:18px;display:flex;flex-direction:column;gap:8px}
 .mod.best{border-color:var(--c)}
 .mhead{display:flex;align-items:center;gap:12px}
@@ -23,6 +23,7 @@ legend{font:700 18px var(--head);margin-bottom:10px}
 .mod p{color:var(--soft);font-size:15px}
 .mod .btn{align-self:flex-start;margin-top:auto}
 .none{margin-top:24px;color:var(--soft)}
+.wrap{max-width:860px}
 </style>
 </head>
 <body>
@@ -120,5 +121,6 @@ chips('grades', GRADES, 'grade');
 chips('topics', TOPICS, 'topic');
 render();
 </script>
+<script src="fit.js"></script>
 </body>
 </html>

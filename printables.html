@@ -30,6 +30,7 @@ a.card2:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 .tag{display:inline-block;background:var(--lav);color:var(--black);font-weight:700;font-size:12px;letter-spacing:.08em;padding:3px 8px;vertical-align:3px}
 .body .top{display:flex;align-items:flex-start;gap:10px}.body .top h3{flex:1 1 auto}
 @media (max-width:600px){.cards{grid-template-columns:1fr}.art{flex-basis:84px}}
+.wrap{max-width:860px}
 </style>
 </head>
 <body>
@@ -109,5 +110,6 @@ GROUPS.forEach(function (g) {
   sec.appendChild(grid); box.appendChild(sec);
 });
 </script>
+<script src="fit.js"></script>
 </body>
 </html>
