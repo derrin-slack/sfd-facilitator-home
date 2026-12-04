@@ -58,8 +58,18 @@ h1{margin-top:6px;font-family:var(--head);font-weight:700;font-size:40px;line-he
 .st .n{font-family:var(--head);font-size:30px;line-height:1}
 .st h3{margin-top:8px;font-weight:700;font-size:16px;color:#fff}
 .st p{margin-top:4px;font-size:13.5px;line-height:1.4;color:var(--soft)}
+.src{margin-top:8px;font-size:12px;line-height:1.45;color:var(--mute)}
+.bar{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.bar .card h3 .num{display:inline-block;min-width:22px;color:var(--pink)}
+.cv{margin-top:12px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;padding:16px 20px;background:var(--card);border:2px solid var(--line);border-left:6px solid var(--lav);list-style:none}
+.cv li{position:relative;padding-left:16px;font-size:14.5px;line-height:1.45;color:var(--text)}
+.cv li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;background:var(--pink)}
+.vid{position:relative;margin-top:12px;padding-top:56.25%;background:var(--black);border:2px solid var(--line)}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.next{margin-top:14px;font-size:15px;line-height:1.5;color:var(--soft)}
+.next a{color:var(--cyan)}
 @media (max-width:720px){
- .grid,.grid.two,.themes{grid-template-columns:1fr}
+ .grid,.grid.two,.themes,.bar,.cv{grid-template-columns:1fr}
  .stats{grid-template-columns:1fr 1fr}
  .steps{grid-template-columns:1fr 1fr}
  h1{font-size:30px}
@@ -73,7 +83,7 @@ h1{margin-top:6px;font-family:var(--head);font-weight:700;font-size:40px;line-he
 var FORYOU='https://sfdclubs.disco.co/home';
 var L={
  '1':{t:'Clubs Onboarding Session',k:'Watch · 5 min',left:'about 35 minutes left'},
- '2':{t:'STEM From Dance 101',k:'Read · 5 min',left:'about 30 minutes left',sub:'Two minutes on who we are and why your Club matters.'},
+ '2':{t:'STEM From Dance 101',k:'Read · 8 min',left:'about 30 minutes left',sub:'Who we are and why your Club matters.'},
  '3':{t:'Clubs Overview',k:'Read · 5 min',left:'about 25 minutes left',sub:'What a Club is, the nine modules, and how every module runs.'},
  '4':{t:'Facilitator Expectations',k:'Watch · 8 min',left:'about 20 minutes left'},
  '5':{t:'Building a Positive Learning Environment',k:'Watch · 11 min',left:'about 10 minutes left'}
@@ -84,40 +94,56 @@ function header(){
  '<p class="k l">Lesson '+n+' · '+d.k+'</p><h1>'+d.t+'</h1>'+(d.sub?'<p class="lead">'+d.sub+'</p>':'')+'</div>';
 }
 function body2(){
- var dance=[['Learning in the body','when a girl trains a model on her own breaking moves, the idea lives in her body as well as her mind.',''],
-  ['Belonging',"dance styles rooted in girls' own cultures tell them, from day one, that they belong here.",'o'],
-  ['Joy','joy lowers anxiety and keeps girls coming back, and coming back is where learning grows.','c'],
-  ['Sequencing','building a routine means breaking moves into ordered steps, just like an algorithm.','l'],
-  ['Problem solving','making a dance fit the music, the time and the group is the same design thinking engineers use.',''],
-  ['Teamwork','a crew that builds and performs a dance together practices the same skills a team uses to build software.','o']];
+ var dance=[['Embodied Learning','Exploring a STEM idea through movement helps girls understand and remember it.',''],
+  ['Cultural Identity and Belonging','Girls explore the cultural roots of dance and bring their own experiences and ideas to what they create.','o'],
+  ['Joy as a Learning Accelerator','The joy of dance can ease anxiety and help girls feel ready to try new ideas. It gives them a reason to come back and keep learning.','c'],
+  ['Sequencing and Pattern Recognition','When girls put dance moves in order and repeat patterns, they practice the same thinking that goes into writing an algorithm.','l'],
+  ['Creative Problem-Solving','Girls test and revise their choreography to make it work for the music, the space, and the group.',''],
+  ['Collaborative Teamwork','Creating a dance together gives girls practice sharing ideas, giving feedback, and working toward a common goal.','o']];
+ var barriers=[['Confidence','By second grade, before any difference in performance shows up, many girls lose confidence in math. There is no biological difference behind it.','AAUW, 2020 and 2024',''],
+  ['Pathways','Students who take advanced math and science courses often go on to STEM degrees, but many girls never get a clear path into those courses.','Change the Equation, 2017','o'],
+  ['Seeing Themselves','Girls who learn from women in STEM feel more confident pursuing it. Without those examples, it is harder for girls to picture themselves in STEM roles.','Belief that some fields require brilliance may keep women out, 2015','c'],
+  ['Belonging','Classrooms where girls are well represented build a sense of belonging, which helps girls stay in STEM when other spaces feel unwelcoming.','AAUW, Why So Few?, 2010','l']];
  var stats=[['76%','of girls report feeling they belong in STEM spaces','more than double the national average of 35%'],
   ['90%','are excited about STEM careers',''],
   ['97%','of facilitators saw their girls grow more confident',''],
-  ['14','years of dance-integrated STEM','and a seven-year research partnership with NYU Steinhardt, funded by NSF']];
+  ['14','years of dance-integrated STEM','and a seven-year collaborative research partnership with NYU Steinhardt, funded by NSF']];
+ var values=['They are facilitator-led spaces','Facilitators bring their passion into the room','Girls are encouraged to pursue their vision and to persevere','Relationships are what make everything work','They are spaces of collaboration and mutual support','They are welcoming spaces','They show our commitment to high-quality programming','There is a palpable sense of agency and belonging'];
  return '<div class="mission"><p class="k c">Our mission</p><p class="q">STEM From Dance equips girls to become the innovators, engineers, and creators the world needs, building creativity, confidence, and skills through the transformative power of dance.</p></div>'+
  '<div class="sec"><p class="k l">Our vision</p><p class="lead">A future where girls from every community lead in STEM careers, drive innovation, and build economic prosperity for their families and communities.</p></div>'+
- '<div class="sec"><p class="k o">What we do</p><p class="lead">Through SFD Clubs, we train teachers, after-school leaders, and community members like you to guide girls through year-round, dance-integrated STEM, from AI and data science to computer science and engineering. Girls build creativity, confidence, and skills over months, with the same caring adult and the same circle of peers.</p></div>'+
- '<div class="sec"><p class="k p">Why dance</p><p class="lead">Dance gives girls a reason to care about the STEM before anyone asks them to master it. Time in a Club gives that curiosity room to become skill.</p><div class="grid">'+
- dance.map(function(c){return '<div class="card '+c[2]+'"><h3>'+c[0]+'</h3><p>'+c[1].charAt(0).toUpperCase()+c[1].slice(1)+'</p></div>'}).join('')+'</div></div>'+
+ '<div class="sec"><p class="k o">What we do</p><p class="lead">Through STEM From Dance Clubs, we provide curriculum, training, and ongoing support to help teachers, after-school leaders, community members, and parents teach STEM through dance. Girls explore AI, data science, computer science, and engineering as they build, code, and perform. Over a series of sessions with the same facilitator and peers, they build creativity, confidence, and STEM skills.</p></div>'+
+ '<div class="sec"><p class="k p">Our why</p><p class="lead">STEM jobs are projected to grow 10.4% over the next decade, compared with 3.6% for all other fields. Women hold just 26% of STEM jobs, a share that has barely moved since 2000, and women of color hold less than 5% despite making up more than 20% of the population. The median STEM job pays more than twice the median non-STEM job, so every girl who leaves STEM is a family that misses a pathway to economic security.</p>'+
+ '<p class="lead" style="margin-top:12px">STEM From Dance has built a distinctive STEM career pathway, powered by dance, that changes how facilitators teach and how girls experience STEM. At its center are SFD Clubs, which embed our curriculum in schools and community organizations year-round. A trained facilitator guides the same group of girls week after week, so confidence has time to grow and STEM and dance have time to come together in projects girls build, code, and perform. Our Impact Index measures the five cognitive and social-emotional milestones research links most closely to long-term STEM persistence.</p>'+
+ '<p class="src">Sources: BLS, 2024 (job growth); U.S. Department of Labor, 2024 (women in STEM); National Girls Collaborative Project, 2024 (women of color); BLS, 2023 (median wages).</p></div>'+
+ '<div class="sec"><p class="k o">Where girls leave STEM</p><p class="lead">Girls start to leave STEM early, and for reasons that have nothing to do with ability. SFD Clubs are designed to close these gaps, and as a facilitator, you play a critical role in helping us do just that.</p><div class="bar">'+
+ barriers.map(function(b,i){return '<div class="card '+b[3]+'"><h3><span class="num">'+(i+1)+'</span>'+b[0]+'</h3><p>'+b[1]+'</p><p class="src">'+b[2]+'</p></div>'}).join('')+'</div></div>'+
+ '<div class="sec"><p class="k p">Why dance</p><p class="lead">Dance gives girls a hands-on way to explore STEM. They use movement to try ideas, see what happens, and build on what they discover together. In a Club, girls might build and test a working speaker while exploring the science of sound, or train an AI model to recognize their own breaking moves. Six principles shape how that works.</p><div class="grid">'+
+ dance.map(function(c){return '<div class="card '+c[2]+'"><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>'}).join('')+'</div></div>'+
  '<div class="sec"><p class="k c">Why it works</p><div class="stats">'+
- stats.map(function(s){return '<div class="stat"><p class="n">'+s[0]+'</p><p><b>'+s[1]+'</b>'+(s[2]?', '+s[2]:'')+'.</p></div>'}).join('')+'</div></div>'+
- '<div class="call"><h3>Why you matter</h3><p>Girls start forming their ideas about STEM by about age eight, and many of those signals come from the adults around them. You are one of those adults. When you change how girls experience STEM, you change who enters the STEM workforce.</p></div>';
+ stats.map(function(s){return '<div class="stat"><p class="n">'+s[0]+'</p><p><b>'+s[1]+'</b>'+(s[2]?', '+s[2]:'')+'.</p></div>'}).join('')+'</div>'+
+ '<p class="src">Girls\' results come from SFD participant surveys, and the 97% comes from SFD facilitator surveys.</p></div>'+
+ '<div class="sec"><p class="k l">Core values in the classroom</p><p class="lead">What every SFD Club feels like.</p><ul class="cv">'+values.map(function(v){return '<li>'+v+'</li>'}).join('')+'</ul></div>'+
+ '<div class="sec"><p class="k o">Yamilée\'s story</p><p class="lead">STEM From Dance was founded in 2012, but the story starts long before that. Watch our founder, Yamilée Toussaint, share how it began.</p><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/fiAFL7IxKos" title="Yamilée Toussaint: Breaking the Wall to Diversity in STEM through Dance" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div>'+
+ '<div class="call"><h3>Why you matter</h3><p>Girls begin losing confidence in math as early as second grade, before any difference in performance shows up, and many of those signals come from the adults around them. You are one of those adults. When you change how girls experience STEM, you change who enters the STEM workforce.</p>'+
+ '<p style="margin-top:10px">When you meet with the same group of girls over time, you get to notice what\'s changing. Ask how they came up with an idea, celebrate their progress, and encourage them to try again when something doesn\'t work. Those moments help girls see themselves as STEM learners.</p></div>'+
+ '<p class="next">Next, you\'ll see how this comes to life in a Club.</p>';
 }
 function body3(){
  var special=[['The same caring adult',"You meet with the same girls session after session, so you can notice their progress and push them when they're ready.",''],
   ['Built for progression','Every module ends in something girls made. Run several modules and girls take on more each time.','o'],
-  ['A community of girls who do STEM','Girls rehearse, debug and perform together until doing STEM feels normal.','c']];
+  ['A community of girls who do STEM','As girls rehearse, solve problems, and perform together, they begin to see themselves and one another as STEM learners and creators.','c']];
  var col={A:'#DA328A',B:'#FF5700',C:'#70E2F7',D:'#EBB1F4',E:'#DA328A',F:'#FF5700',G:'#70E2F7',H:'#EBB1F4',I:'#DA328A'};
  var themes=[['AI and computing',[['A','Afrobeats & AI'],['B','Reggaeton, Algorithms & Virality'],['D','Break Dance Machine'],['I','ChoreoGPT']]],
   ['Physics and engineering',[['C','Rhythm, Rotation & Radical Moves'],['G','Speakerboxx'],['H','Dance Shoe Design']]],
   ['Health and environment',[['E','Carbon Footstep'],['F','No Breath, No Justice']]]];
- var steps=[['Pick','choose a module that fits your girls.','#DA328A'],['Prep','read Before You Teach and print what you need.','#FF5700'],['Teach','follow the lessons, one at a time.','#70E2F7'],['Get help','ask SFD or join Club Support Hours.','#EBB1F4'],['Celebrate','share the final piece and do the surveys.','#DA328A']];
- return '<div class="sec" style="margin-top:20px"><p class="k c">What a Club is</p><p class="lead">An SFD Club brings SFD\'s curriculum into your school or community organization, year-round. SFD provides the curriculum, training and materials at no cost, and Clubs are free to sites and families. You set a schedule that fits your community, most often once or twice a week.</p></div>'+
+ var CSH='https://sfdclubs.disco.co/events-calendar';
+ var steps=[['Pick','Choose a module that fits your girls.','#DA328A'],['Prep','Open Before You Teach, preview your first lesson, and check what to set up or print.','#FF5700'],['Teach','Follow the lessons, one at a time.','#70E2F7'],['Get help','Ask SFD or join <a href="'+CSH+'" target="_top" style="color:#EBB1F4">Club Support Hours</a>.','#EBB1F4'],['Celebrate','Share the final piece and do the surveys.','#DA328A']];
+ return '<div class="sec" style="margin-top:20px"><p class="k c">What a Club is</p><p class="lead">SFD Clubs are free, facilitator-led programs for girls in grades 3 to 12. You can start a Club on your own or with a school or community organization. STEM From Dance provides the curriculum, facilitator training, and ongoing support at no cost, and Clubs are free to sites and families. You or your host arrange a space to move, access to devices, and any supplies for your chosen module. Clubs are available year-round, and you choose when and how often to meet.</p></div>'+
  '<div class="sec"><p class="k l">What makes a Club special</p><div class="grid">'+special.map(function(c){return '<div class="card '+c[2]+'"><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>'}).join('')+'</div></div>'+
- '<div class="sec"><p class="k o">Nine modules to choose from</p><p class="lead">Choose the modules that fit your girls\' interests and your schedule. Run one module or several, in any order.</p><div class="themes">'+
+ '<div class="sec"><p class="k o">Nine modules to choose from</p><p class="lead">Choose a module based on what your girls are curious about and what fits your Club\'s schedule. Run one module or several, in any order. Each module ends with a project girls create themselves, like building and testing a working speaker in Speakerboxx or creating an AI-generated Afrobeats track in Afrobeats & AI.</p><div class="themes">'+
  themes.map(function(t){return '<div class="theme"><h3>'+t[0]+'</h3>'+t[1].map(function(m){return '<div class="mod"><i style="background:'+col[m[0]]+'">'+m[0]+'</i><span>'+m[1]+'</span></div>'}).join('')+'</div>'}).join('')+'</div></div>'+
- '<div class="sec"><p class="k p">Every module runs the same way</p><div class="steps">'+steps.map(function(s,i){return '<div class="st" style="border-top-color:'+s[2]+'"><p class="n" style="color:'+s[2]+'">'+(i+1)+'</p><h3>'+s[0]+'</h3><p>'+s[1].charAt(0).toUpperCase()+s[1].slice(1)+'</p></div>'}).join('')+'</div></div>'+
- '<div class="call"><h3>Along the way</h3><p>Girls track their progress in a <b>Pathway Passport</b> and earn milestones. At the end of each module, girls take a short survey and you fill out the Post-Module Survey.</p></div>';
+ '<div class="sec"><p class="k p">How to plan and run a module</p><div class="steps">'+steps.map(function(s,i){return '<div class="st" style="border-top-color:'+s[2]+'"><p class="n" style="color:'+s[2]+'">'+(i+1)+'</p><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>'}).join('')+'</div></div>'+
+ '<div class="call"><h3>Along the way</h3><p>Girls track their progress and earn milestones in their <b>Pathway Passport</b>. At the end of each module, open <b>Close Out</b> in Disco. Have the girls complete the student survey, then complete the facilitator survey yourself.</p></div>';
 }
 var bodyFn = n==='3'?body3:body2;
 var html = part==='body' ? bodyFn() : part==='all' ? header()+'<div style="height:28px"></div>'+bodyFn() : header();
