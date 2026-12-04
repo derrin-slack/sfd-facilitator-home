@@ -31,7 +31,7 @@ legend{font:700 18px var(--head);margin-bottom:10px}
 <main class="wrap">
 <p class="eyebrow">Not sure where to start?</p>
 <h1>Find your module</h1>
-<p class="sub">Pick your students' grade and what they love.</p>
+<p class="sub">Pick your students' grade and what they're curious about.</p>
 <p style="margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="btn ghost" href="files/sfd-choosing-your-first-module.pdf" target="_blank" rel="noopener" download>Download guide</a><span class="muted" style="font-size:14px">All nine modules on one printable PDF.</span></p>
 
 <fieldset>
@@ -39,7 +39,7 @@ legend{font:700 18px var(--head);margin-bottom:10px}
 <div class="chips" id="grades"></div>
 </fieldset>
 <fieldset>
-<legend>What do they love?</legend>
+<legend>What are they curious about?</legend>
 <div class="chips" id="topics"></div>
 </fieldset>
 
@@ -48,15 +48,15 @@ legend{font:700 18px var(--head);margin-bottom:10px}
 <script>
 // Fill each module link in once the Disco course pages are set.
 var MODS = [
-  { l: 'A', t: 'Afrobeats & AI', s: 'Music, movement and machine learning', p: 'Crews dance to an AI music track they made.', core: [6,10], adapt: [5,12], topics: ['ai'], href: 'https://sfdclubs.disco.co/p/module-a-afrobeats-ai/dashboard' },
-  { l: 'B', t: 'Reggaeton, Algorithms & Virality', s: 'How social media feeds work', p: 'Crews make a TikTok ready dance video about algorithms.', core: [6,10], adapt: [5,12], topics: ['ai'], href: 'https://sfdclubs.disco.co/p/module-b-reggaeton-algorithms-virality/dashboard' },
-  { l: 'C', t: 'Rhythm, Rotation & Radical Moves', s: 'Hoop dance and the physics of sound', p: 'Crews perform with hula hoops and instruments they made.', core: [5,8], adapt: [3,10], topics: ['science', 'build'], href: 'https://sfdclubs.disco.co/p/module-c/dashboard' },
-  { l: 'D', t: 'Break Dance Machine', s: 'Breaking meets machine learning', p: 'Crews show three trained moves in a Breaking battle.', core: [6,10], adapt: [5,12], topics: ['ai'], href: 'https://sfdclubs.disco.co/p/module-d-break-dance-machine/dashboard' },
-  { l: 'E', t: 'Carbon Footstep', s: 'Step dance for the climate', p: 'Crews perform a step routine with a chant about the planet.', core: [6,10], adapt: [5,12], topics: ['planet'], href: 'https://sfdclubs.disco.co/p/module-e-carbon-footstep/dashboard' },
-  { l: 'F', t: 'No Breath, No Justice', s: 'Breathing, clean air and speaking up', p: 'Crews perform a dance that speaks up for clean air.', core: [6,10], adapt: [5,12], topics: ['science', 'planet'], href: 'https://sfdclubs.disco.co/p/module-f-no-breath-no-justice/dashboard' },
-  { l: 'G', t: 'Speakerboxx', s: 'Sound you can feel and build', p: 'Crews build a paper plate speaker and test it.', core: [6,10], adapt: [5,12], topics: ['science', 'build'], href: 'https://sfdclubs.disco.co/p/module-g-speakerboxx/dashboard' },
-  { l: 'H', t: 'Dance Shoe Design', s: 'Engineering the perfect dance shoe', p: 'Crews design a dance shoe and pitch it.', core: [6,10], adapt: [5,12], topics: ['build'], href: 'https://sfdclubs.disco.co/p/module-h-dance-shoe-design/dashboard' },
-  { l: 'I', t: 'ChoreoGPT', s: 'AI and the stories only you can tell', p: 'Crews create a dance with help from AI.', core: [6,10], adapt: [5,12], topics: ['ai'], href: 'https://sfdclubs.disco.co/p/module-i-choreogpt/dashboard' }
+  { l: 'A', t: 'Afrobeats & AI', s: 'Music, movement and machine learning', p: 'Crews dance to an AI music track they made.', core: [6,10], adapt: [5,12], topics: ['ai'], cat: 'ai', href: 'https://sfdclubs.disco.co/p/module-a-afrobeats-ai/dashboard' },
+  { l: 'B', t: 'Reggaeton, Algorithms & Virality', s: 'How social media feeds work', p: 'Crews make a TikTok ready dance video about algorithms.', core: [6,10], adapt: [5,12], topics: ['ai'], cat: 'ai', href: 'https://sfdclubs.disco.co/p/module-b-reggaeton-algorithms-virality/dashboard' },
+  { l: 'C', t: 'Rhythm, Rotation & Radical Moves', s: 'Hoop dance and the physics of sound', p: 'Crews perform with hula hoops and instruments they made.', core: [5,8], adapt: [3,10], topics: ['phys'], cat: 'phys', href: 'https://sfdclubs.disco.co/p/module-c/dashboard' },
+  { l: 'D', t: 'Break Dance Machine', s: 'Breaking meets machine learning', p: 'Crews show three trained moves in a Breaking battle.', core: [6,10], adapt: [5,12], topics: ['ai'], cat: 'ai', href: 'https://sfdclubs.disco.co/p/module-d-break-dance-machine/dashboard' },
+  { l: 'E', t: 'Carbon Footstep', s: 'Step dance for the climate', p: 'Crews perform a step routine with a chant about the planet.', core: [6,10], adapt: [5,12], topics: ['health'], cat: 'health', href: 'https://sfdclubs.disco.co/p/module-e-carbon-footstep/dashboard' },
+  { l: 'F', t: 'No Breath, No Justice', s: 'Breathing, clean air and speaking up', p: 'Crews perform a dance that speaks up for clean air.', core: [6,10], adapt: [5,12], topics: ['health'], cat: 'health', href: 'https://sfdclubs.disco.co/p/module-f-no-breath-no-justice/dashboard' },
+  { l: 'G', t: 'Speakerboxx', s: 'Sound you can feel and build', p: 'Crews build a paper plate speaker and test it.', core: [6,10], adapt: [5,12], topics: ['phys'], cat: 'phys', href: 'https://sfdclubs.disco.co/p/module-g-speakerboxx/dashboard' },
+  { l: 'H', t: 'Dance Shoe Design', s: 'Engineering the perfect dance shoe', p: 'Crews design a dance shoe and pitch it.', core: [6,10], adapt: [5,12], topics: ['phys'], cat: 'phys', href: 'https://sfdclubs.disco.co/p/module-h-dance-shoe-design/dashboard' },
+  { l: 'I', t: 'ChoreoGPT', s: 'AI and the stories only you can tell', p: 'Crews create a dance with help from AI.', core: [6,10], adapt: [5,12], topics: ['ai'], cat: 'ai', href: 'https://sfdclubs.disco.co/p/module-i-choreogpt/dashboard' }
 ];
 var GRADES = [
   { id: 'g34', label: 'Grades 3 to 4', lo: 3, hi: 4 },
@@ -67,12 +67,12 @@ var GRADES = [
 ];
 var TOPICS = [
   { id: 'all', label: 'Show me all' },
-  { id: 'ai', label: 'AI and tech' },
-  { id: 'science', label: 'Science and the body' },
-  { id: 'planet', label: 'Climate and justice' },
-  { id: 'build', label: 'Building and design' }
+  { id: 'ai', label: 'AI and computing' },
+  { id: 'phys', label: 'Physics and engineering' },
+  { id: 'health', label: 'Health and environment' }
 ];
 var COLORS = ['var(--orange)', 'var(--pink)', 'var(--lav)', 'var(--cyan)'];
+var CATNAMES = {ai:'AI and computing', phys:'Physics and engineering', health:'Health and environment'};
 var state = { grade: 'g68', topic: 'all' };
 function chips(boxId, list, key) {
   var box = document.getElementById(boxId);
@@ -109,6 +109,7 @@ function render() {
     var h = document.createElement('h2'); h.style.fontSize = '22px'; h.textContent = 'Module ' + m.l + ': ' + m.t;
     hd.appendChild(l); hd.appendChild(h); a.appendChild(hd);
     if (k === 0) { var t = document.createElement('span'); t.className = 'tag'; t.textContent = 'Best match'; a.appendChild(t); }
+    var cy = document.createElement('p'); cy.style.cssText='font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)'; cy.textContent = CATNAMES[m.cat]; a.appendChild(cy);
     var s = document.createElement('p'); s.textContent = m.s + '. ' + m.p; a.appendChild(s);
     var f = document.createElement('p'); f.style.fontSize = '13px'; f.style.color = 'var(--muted)';
     f.textContent = x.f === 'core' ? 'Made for these grades.' : 'Works for these grades with small changes.';
